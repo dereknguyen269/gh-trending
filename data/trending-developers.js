@@ -1,28 +1,41 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-01T16:04:28.603Z",
+  "updatedAt": "2026-12-02T21:33:28.559Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "code-yeongyu",
+      "id": "pbakaus",
       "rank": "#01",
-      "name": "YeonGyu-Kim",
-      "username": "code-yeongyu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4",
-      "url": "https://github.com/code-yeongyu",
+      "name": "Paul Bakaus",
+      "username": "pbakaus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43004?s=96&v=4",
+      "url": "https://github.com/pbakaus",
       "popularRepository": {
-        "name": "oh-my-openagent",
-        "url": "https://github.com/code-yeongyu/oh-my-openagent",
-        "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+        "name": "impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
       },
-      "why": "YeonGyu-Kim is trending because their repository oh-my-openagent is receiving visible attention on GitHub today.",
+      "why": "Paul Bakaus is trending because their repository impeccable is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "saladday",
+      "id": "tiensonqin",
       "rank": "#02",
+      "name": "Tienson Qin",
+      "username": "tiensonqin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/479169?s=96&v=4",
+      "url": "https://github.com/tiensonqin",
+      "popularRepository": null,
+      "why": "Tienson Qin is trending because GitHub users are visiting and following their work today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "saladday",
+      "rank": "#03",
       "name": "SaladDay",
       "username": "SaladDay",
       "avatarUrl": "https://avatars.githubusercontent.com/u/92240037?s=96&v=4",
@@ -36,19 +49,6 @@ window.trendingDevelopers = {
       "tags": [
         "Developer",
         "Tooling"
-      ]
-    },
-    {
-      "id": "tiensonqin",
-      "rank": "#03",
-      "name": "Tienson Qin",
-      "username": "tiensonqin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/479169?s=96&v=4",
-      "url": "https://github.com/tiensonqin",
-      "popularRepository": null,
-      "why": "Tienson Qin is trending because GitHub users are visiting and following their work today.",
-      "tags": [
-        "Developer"
       ]
     },
     {
@@ -69,77 +69,97 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "mattzcarey",
+      "id": "backnotprop",
       "rank": "#05",
-      "name": "Matt",
-      "username": "mattzcarey",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77928207?s=96&v=4",
-      "url": "https://github.com/mattzcarey",
+      "name": "Michael Ramos",
+      "username": "backnotprop",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4",
+      "url": "https://github.com/backnotprop",
       "popularRepository": {
-        "name": "everystate",
-        "url": "https://github.com/mattzcarey/everystate",
-        "description": "lightning fast, formal verification engine"
+        "name": "plannotator",
+        "url": "https://github.com/backnotprop/plannotator",
+        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
       },
-      "why": "Matt is trending because their repository everystate is receiving visible attention on GitHub today.",
+      "why": "Michael Ramos is trending because their repository plannotator is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer"
+        "Developer",
+        "AI"
       ]
     },
     {
-      "id": "ruvnet",
+      "id": "code-yeongyu",
       "rank": "#06",
-      "name": "rUv",
-      "username": "ruvnet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?s=96&v=4",
-      "url": "https://github.com/ruvnet",
+      "name": "YeonGyu-Kim",
+      "username": "code-yeongyu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4",
+      "url": "https://github.com/code-yeongyu",
       "popularRepository": {
-        "name": "RuView",
-        "url": "https://github.com/ruvnet/RuView",
-        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+        "name": "oh-my-openagent",
+        "url": "https://github.com/code-yeongyu/oh-my-openagent",
+        "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
       },
-      "why": "rUv is trending because their repository RuView is receiving visible attention on GitHub today.",
+      "why": "YeonGyu-Kim is trending because their repository oh-my-openagent is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer"
+        "Developer",
+        "AI"
       ]
     },
     {
-      "id": "gtsteffaniak",
+      "id": "lalalune",
       "rank": "#07",
-      "name": "Graham Steffaniak",
-      "username": "gtsteffaniak",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42989099?s=96&v=4",
-      "url": "https://github.com/gtsteffaniak",
+      "name": "Shaw",
+      "username": "lalalune",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18633264?s=96&v=4",
+      "url": "https://github.com/lalalune",
       "popularRepository": {
-        "name": "filebrowser",
-        "url": "https://github.com/gtsteffaniak/filebrowser",
-        "description": "📂 Web File Browser"
+        "name": "vibestack",
+        "url": "https://github.com/lalalune/vibestack",
+        "description": "Ship apps. Not slop."
       },
-      "why": "Graham Steffaniak is trending because their repository filebrowser is receiving visible attention on GitHub today.",
+      "why": "Shaw is trending because their repository vibestack is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "Web"
       ]
     },
     {
-      "id": "simonklee",
+      "id": "kunchenguid",
       "rank": "#08",
-      "name": "Simon Klee",
-      "username": "simonklee",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/52795?s=96&v=4",
-      "url": "https://github.com/simonklee",
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3233006?s=96&v=4",
+      "url": "https://github.com/kunchenguid",
       "popularRepository": {
-        "name": "opencode-native-preview",
-        "url": "https://github.com/simonklee/opencode-native-preview",
-        "description": "OpenCode Native CLI Preview builds"
+        "name": "firstmate",
+        "url": "https://github.com/kunchenguid/firstmate",
+        "description": "Talk to one agent. Ship with a crew."
       },
-      "why": "Simon Klee is trending because their repository opencode-native-preview is receiving visible attention on GitHub today.",
+      "why": "Kun Chen is trending because their repository firstmate is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "ccch1mneyyy",
+      "rank": "#09",
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
+      "url": "https://github.com/ccch1mneyyy",
+      "popularRepository": {
+        "name": "dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+      },
+      "why": "Chimney is trending because their repository dsh-Go is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
       "id": "dogancanbakir",
-      "rank": "#09",
+      "rank": "#10",
       "name": "Dogan Can Bakir",
       "username": "dogancanbakir",
       "avatarUrl": "https://avatars.githubusercontent.com/u/65292895?s=96&v=4",
@@ -151,85 +171,67 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "vshulcz",
-      "rank": "#10",
-      "name": "Vlad Shulcz",
-      "username": "vshulcz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/99616188?s=96&v=4",
-      "url": "https://github.com/vshulcz",
+      "id": "eric8810",
+      "rank": "#11",
+      "name": "scotares",
+      "username": "eric8810",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/756579?s=96&v=4",
+      "url": "https://github.com/eric8810",
       "popularRepository": {
-        "name": "deja-vu",
-        "url": "https://github.com/vshulcz/deja-vu",
-        "description": "Claude Code, Codex & Cursor memory — local MCP memory, session history search & coding agent handoff."
+        "name": "rutis",
+        "url": "https://github.com/eric8810/rutis",
+        "description": "Cordis core paradigm in idiomatic Rust: five-pillar kernel + minimal agent framework on the aimux LanguageModel seam"
       },
-      "why": "Vlad Shulcz is trending because their repository deja-vu is receiving visible attention on GitHub today.",
+      "why": "scotares is trending because their repository rutis is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "mwbrooks",
-      "rank": "#11",
-      "name": "Michael Brooks",
-      "username": "mwbrooks",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/21328?s=96&v=4",
-      "url": "https://github.com/mwbrooks",
-      "popularRepository": {
-        "name": "michaelbrooks.ca",
-        "url": "https://github.com/mwbrooks/michaelbrooks.ca",
-        "description": "Website for michaelbrooks.ca"
-      },
-      "why": "Michael Brooks is trending because their repository michaelbrooks.ca is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
-      ]
-    },
-    {
-      "id": "devswha",
+      "id": "loopglitch26",
       "rank": "#12",
-      "name": "Hako",
-      "username": "devswha",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25837994?s=96&v=4",
-      "url": "https://github.com/devswha",
-      "popularRepository": {
-        "name": "ovis",
-        "url": "https://github.com/devswha/ovis",
-        "description": "Ovis (formerly herdr web UI): free, open-source browser and phone client for herdr. Chat and live terminal for Claude Code, Codex and eve…"
-      },
-      "why": "Hako is trending because their repository ovis is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
-      ]
-    },
-    {
-      "id": "odykyi",
-      "rank": "#13",
-      "name": "odykyi",
-      "username": "odykyi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24225497?s=96&v=4",
-      "url": "https://github.com/odykyi",
+      "name": "LoopGlitch26",
+      "username": "LoopGlitch26",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53336715?s=96&v=4",
+      "url": "https://github.com/LoopGlitch26",
       "popularRepository": null,
-      "why": "odykyi is trending because GitHub users are visiting and following their work today.",
+      "why": "LoopGlitch26 is trending because GitHub users are visiting and following their work today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "maziyarpanahi",
-      "rank": "#14",
-      "name": "Maziyar Panahi",
-      "username": "maziyarpanahi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5762953?s=96&v=4",
-      "url": "https://github.com/maziyarpanahi",
+      "id": "emilk",
+      "rank": "#13",
+      "name": "Emil Ernerfeldt",
+      "username": "emilk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1148717?s=96&v=4",
+      "url": "https://github.com/emilk",
       "popularRepository": {
-        "name": "openmed",
-        "url": "https://github.com/maziyarpanahi/openmed",
-        "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed P…"
+        "name": "egui",
+        "url": "https://github.com/emilk/egui",
+        "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native"
       },
-      "why": "Maziyar Panahi is trending because their repository openmed is receiving visible attention on GitHub today.",
+      "why": "Emil Ernerfeldt is trending because their repository egui is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Web"
+      ]
+    },
+    {
+      "id": "makazhanalpamys",
+      "rank": "#14",
+      "name": "Alpamys Makazhan",
+      "username": "MakazhanAlpamys",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/188336071?s=96&v=4",
+      "url": "https://github.com/MakazhanAlpamys",
+      "popularRepository": {
+        "name": "Soup",
+        "url": "https://github.com/MakazhanAlpamys/Soup",
+        "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU."
+      },
+      "why": "Alpamys Makazhan is trending because their repository Soup is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
