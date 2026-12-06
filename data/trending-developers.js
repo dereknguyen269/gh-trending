@@ -1,64 +1,10 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-05T07:46:07.288Z",
+  "updatedAt": "2026-12-06T07:33:08.234Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "pbakaus",
-      "rank": "#01",
-      "name": "Paul Bakaus",
-      "username": "pbakaus",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/43004?s=96&v=4",
-      "url": "https://github.com/pbakaus",
-      "popularRepository": {
-        "name": "impeccable",
-        "url": "https://github.com/pbakaus/impeccable",
-        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-      },
-      "why": "Paul Bakaus is trending because their repository impeccable is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "derekross",
-      "rank": "#02",
-      "name": "Derek Ross",
-      "username": "derekross",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/755144?s=96&v=4",
-      "url": "https://github.com/derekross",
-      "popularRepository": {
-        "name": "omamobile",
-        "url": "https://github.com/derekross/omamobile",
-        "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…"
-      },
-      "why": "Derek Ross is trending because their repository omamobile is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "sam-goodwin",
-      "rank": "#03",
-      "name": "sam",
-      "username": "sam-goodwin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38672686?s=96&v=4",
-      "url": "https://github.com/sam-goodwin",
-      "popularRepository": {
-        "name": "vocs",
-        "url": "https://github.com/sam-goodwin/vocs",
-        "description": "Minimal Docs for Agents & Humans."
-      },
-      "why": "sam is trending because their repository vocs is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
       "id": "deepcoldy",
-      "rank": "#04",
+      "rank": "#01",
       "name": "DeepCold",
       "username": "deepcoldy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4",
@@ -75,8 +21,25 @@ window.trendingDevelopers = {
       ]
     },
     {
+      "id": "ccch1mneyyy",
+      "rank": "#02",
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
+      "url": "https://github.com/ccch1mneyyy",
+      "popularRepository": {
+        "name": "dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+      },
+      "why": "Chimney is trending because their repository dsh-Go is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
       "id": "backnotprop",
-      "rank": "#05",
+      "rank": "#03",
       "name": "Michael Ramos",
       "username": "backnotprop",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4",
@@ -93,8 +56,75 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "andreknieriem",
+      "id": "derekross",
+      "rank": "#04",
+      "name": "Derek Ross",
+      "username": "derekross",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/755144?s=96&v=4",
+      "url": "https://github.com/derekross",
+      "popularRepository": {
+        "name": "omamobile",
+        "url": "https://github.com/derekross/omamobile",
+        "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…"
+      },
+      "why": "Derek Ross is trending because their repository omamobile is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "trueadm",
+      "rank": "#05",
+      "name": "Dominic Gannaway",
+      "username": "trueadm",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1519870?s=96&v=4",
+      "url": "https://github.com/trueadm",
+      "popularRepository": null,
+      "why": "Dominic Gannaway is trending because GitHub users are visiting and following their work today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "chenhg5",
       "rank": "#06",
+      "name": "cg33",
+      "username": "chenhg5",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4344486?s=96&v=4",
+      "url": "https://github.com/chenhg5",
+      "popularRepository": {
+        "name": "cc-connect",
+        "url": "https://github.com/chenhg5/cc-connect",
+        "description": "Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Di…"
+      },
+      "why": "cg33 is trending because their repository cc-connect is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "pbakaus",
+      "rank": "#07",
+      "name": "Paul Bakaus",
+      "username": "pbakaus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43004?s=96&v=4",
+      "url": "https://github.com/pbakaus",
+      "popularRepository": {
+        "name": "impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+      },
+      "why": "Paul Bakaus is trending because their repository impeccable is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "andreknieriem",
+      "rank": "#08",
       "name": "Andre Rinas",
       "username": "andreknieriem",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4500367?s=96&v=4",
@@ -111,18 +141,31 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "zhayujie",
-      "rank": "#07",
-      "name": "zhayujie",
-      "username": "zhayujie",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26161723?s=96&v=4",
-      "url": "https://github.com/zhayujie",
+      "id": "ryancavanaugh",
+      "rank": "#09",
+      "name": "Ryan Cavanaugh",
+      "username": "RyanCavanaugh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6685088?s=96&v=4",
+      "url": "https://github.com/RyanCavanaugh",
+      "popularRepository": null,
+      "why": "Ryan Cavanaugh is trending because GitHub users are visiting and following their work today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "100yenadmin",
+      "rank": "#10",
+      "name": "EVA",
+      "username": "100yenadmin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/239388517?s=96&v=4",
+      "url": "https://github.com/100yenadmin",
       "popularRepository": {
-        "name": "CowAgent",
-        "url": "https://github.com/zhayujie/CowAgent",
-        "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agen…"
+        "name": "hermes-plan-mode",
+        "url": "https://github.com/100yenadmin/hermes-plan-mode",
+        "description": "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve."
       },
-      "why": "zhayujie is trending because their repository CowAgent is receiving visible attention on GitHub today.",
+      "why": "EVA is trending because their repository hermes-plan-mode is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI",
@@ -130,125 +173,73 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "slavakurilyak",
-      "rank": "#08",
-      "name": "Slava Kurilyak",
-      "username": "slavakurilyak",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6625584?s=96&v=4",
-      "url": "https://github.com/slavakurilyak",
+      "id": "richiemcilroy",
+      "rank": "#11",
+      "name": "Richie McIlroy",
+      "username": "richiemcilroy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33632126?s=96&v=4",
+      "url": "https://github.com/richiemcilroy",
       "popularRepository": {
-        "name": "awesome-ai-agents",
-        "url": "https://github.com/slavakurilyak/awesome-ai-agents",
-        "description": "Awesome list of 300+ agentic AI resources"
+        "name": "Tov",
+        "url": "https://github.com/richiemcilroy/Tov",
+        "description": "A TypeScript-shaped language built for coding agents. It compiles to small, fast native binaries."
       },
-      "why": "Slava Kurilyak is trending because their repository awesome-ai-agents is receiving visible attention on GitHub today.",
+      "why": "Richie McIlroy is trending because their repository Tov is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "lalalune",
-      "rank": "#09",
-      "name": "Shaw",
-      "username": "lalalune",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18633264?s=96&v=4",
-      "url": "https://github.com/lalalune",
-      "popularRepository": {
-        "name": "vibestack",
-        "url": "https://github.com/lalalune/vibestack",
-        "description": "Ship apps. Not slop."
-      },
-      "why": "Shaw is trending because their repository vibestack is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
-      ]
-    },
-    {
-      "id": "yzhangcs",
-      "rank": "#10",
-      "name": "Yu Zhang",
-      "username": "yzhangcs",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18402347?s=96&v=4",
-      "url": "https://github.com/yzhangcs",
-      "popularRepository": {
-        "name": "parser",
-        "url": "https://github.com/yzhangcs/parser",
-        "description": "🚀 State-of-the-art parsers for natural language."
-      },
-      "why": "Yu Zhang is trending because their repository parser is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "jxxghp",
-      "rank": "#11",
-      "name": "jxxghp",
-      "username": "jxxghp",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/51039935?s=96&v=4",
-      "url": "https://github.com/jxxghp",
-      "popularRepository": {
-        "name": "MoviePilot",
-        "url": "https://github.com/jxxghp/MoviePilot",
-        "description": "NAS媒体库自动化管理工具"
-      },
-      "why": "jxxghp is trending because their repository MoviePilot is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "chenyme",
+      "id": "adulau",
       "rank": "#12",
-      "name": "Chenyme",
-      "username": "chenyme",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/118253778?s=96&v=4",
-      "url": "https://github.com/chenyme",
+      "name": "Alexandre Dulaunoy",
+      "username": "adulau",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3309?s=96&v=4",
+      "url": "https://github.com/adulau",
       "popularRepository": {
-        "name": "grok2api",
-        "url": "https://github.com/chenyme/grok2api",
-        "description": "Multi-account API gateway for Grok Build, Grok Web, and Grok Console"
+        "name": "mmdb-server",
+        "url": "https://github.com/adulau/mmdb-server",
+        "description": "mmdb-server is an open source fast API server to lookup IP addresses for their geographic location."
       },
-      "why": "Chenyme is trending because their repository grok2api is receiving visible attention on GitHub today.",
+      "why": "Alexandre Dulaunoy is trending because their repository mmdb-server is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "justvugg",
+      "rank": "#13",
+      "name": "Vincenzo Fornaro",
+      "username": "JustVugg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13022503?s=96&v=4",
+      "url": "https://github.com/JustVugg",
+      "popularRepository": {
+        "name": "colibri",
+        "url": "https://github.com/JustVugg/colibri",
+        "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from…"
+      },
+      "why": "Vincenzo Fornaro is trending because their repository colibri is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "teng-lin",
+      "rank": "#14",
+      "name": "Teng Lin",
+      "username": "teng-lin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/737447?s=96&v=4",
+      "url": "https://github.com/teng-lin",
+      "popularRepository": {
+        "name": "notebooklm-py",
+        "url": "https://github.com/teng-lin/notebooklm-py",
+        "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capa…"
+      },
+      "why": "Teng Lin is trending because their repository notebooklm-py is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
-        "Web"
-      ]
-    },
-    {
-      "id": "ccch1mneyyy",
-      "rank": "#13",
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
-      "url": "https://github.com/ccch1mneyyy",
-      "popularRepository": {
-        "name": "dsh-Go",
-        "url": "https://github.com/ccch1mneyyy/dsh-Go",
-        "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
-      },
-      "why": "Chimney is trending because their repository dsh-Go is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "andrewnakas",
-      "rank": "#14",
-      "name": "Andrew Nakas",
-      "username": "andrewnakas",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7544678?s=96&v=4",
-      "url": "https://github.com/andrewnakas",
-      "popularRepository": {
-        "name": "gtav-recomp",
-        "url": "https://github.com/andrewnakas/gtav-recomp",
-        "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue"
-      },
-      "why": "Andrew Nakas is trending because their repository gtav-recomp is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
+        "AI"
       ]
     }
   ]
