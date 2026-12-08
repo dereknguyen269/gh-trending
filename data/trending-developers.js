@@ -1,10 +1,62 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-07T08:11:41.463Z",
+  "updatedAt": "2026-12-08T10:55:55.984Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "derekross",
+      "id": "tt-a1i",
       "rank": "#01",
+      "name": "tt-a1i",
+      "username": "tt-a1i",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?s=96&v=4",
+      "url": "https://github.com/tt-a1i",
+      "popularRepository": {
+        "name": "archify",
+        "url": "https://github.com/tt-a1i/archify",
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…"
+      },
+      "why": "tt-a1i is trending because their repository archify is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "koala73",
+      "rank": "#02",
+      "name": "Elie Habib",
+      "username": "koala73",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/996596?s=96&v=4",
+      "url": "https://github.com/koala73",
+      "popularRepository": {
+        "name": "worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+      },
+      "why": "Elie Habib is trending because their repository worldmonitor is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "kim-em",
+      "rank": "#03",
+      "name": "Kim Morrison",
+      "username": "kim-em",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/477956?s=96&v=4",
+      "url": "https://github.com/kim-em",
+      "popularRepository": {
+        "name": "lean-zip",
+        "url": "https://github.com/kim-em/lean-zip",
+        "description": "No popular repository description available."
+      },
+      "why": "Kim Morrison is trending because their repository lean-zip is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "derekross",
+      "rank": "#04",
       "name": "Derek Ross",
       "username": "derekross",
       "avatarUrl": "https://avatars.githubusercontent.com/u/755144?s=96&v=4",
@@ -21,26 +73,8 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "deepcoldy",
-      "rank": "#02",
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4",
-      "url": "https://github.com/deepcoldy",
-      "popularRepository": {
-        "name": "botmux",
-        "url": "https://github.com/deepcoldy/botmux",
-        "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
-      },
-      "why": "DeepCold is trending because their repository botmux is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
       "id": "hoangsvit",
-      "rank": "#03",
+      "rank": "#05",
       "name": "David Nguyen",
       "username": "hoangsvit",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11882322?s=96&v=4",
@@ -55,41 +89,6 @@ window.trendingDevelopers = {
         "Developer",
         "AI",
         "Tooling"
-      ]
-    },
-    {
-      "id": "amir20",
-      "rank": "#04",
-      "name": "Amir Raminfar",
-      "username": "amir20",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/260667?s=96&v=4",
-      "url": "https://github.com/amir20",
-      "popularRepository": {
-        "name": "dozzle",
-        "url": "https://github.com/amir20/dozzle",
-        "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
-      },
-      "why": "Amir Raminfar is trending because their repository dozzle is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "tt-a1i",
-      "rank": "#05",
-      "name": "tt-a1i",
-      "username": "tt-a1i",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?s=96&v=4",
-      "url": "https://github.com/tt-a1i",
-      "popularRepository": {
-        "name": "archify",
-        "url": "https://github.com/tt-a1i/archify",
-        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…"
-      },
-      "why": "tt-a1i is trending because their repository archify is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
       ]
     },
     {
@@ -110,145 +109,130 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "elie222",
+      "id": "cassiiopeia",
       "rank": "#07",
-      "name": "Elie Steinbock",
-      "username": "elie222",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3090527?s=96&v=4",
-      "url": "https://github.com/elie222",
+      "name": "SUH SAECHAN",
+      "username": "Cassiiopeia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/83532821?s=96&v=4",
+      "url": "https://github.com/Cassiiopeia",
       "popularRepository": {
-        "name": "rakazo",
-        "url": "https://github.com/elie222/rakazo",
-        "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+        "name": "pro-sejongpeia",
+        "url": "https://github.com/Cassiiopeia/pro-sejongpeia",
+        "description": "Pro Sejongpeia: 세종대 개발자들의 작은 유토피아 · A little utopia for Sejong developers · 세종대 로그인 API · 세종대학교 포털 인증 (Java/Spring Boot, Python, Node.js)"
       },
-      "why": "Elie Steinbock is trending because their repository rakazo is receiving visible attention on GitHub today.",
+      "why": "SUH SAECHAN is trending because their repository pro-sejongpeia is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "100yenadmin",
+      "id": "ccch1mneyyy",
       "rank": "#08",
-      "name": "EVA",
-      "username": "100yenadmin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/239388517?s=96&v=4",
-      "url": "https://github.com/100yenadmin",
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
+      "url": "https://github.com/ccch1mneyyy",
       "popularRepository": {
-        "name": "hermes-plan-mode",
-        "url": "https://github.com/100yenadmin/hermes-plan-mode",
-        "description": "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve."
+        "name": "dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
       },
-      "why": "EVA is trending because their repository hermes-plan-mode is receiving visible attention on GitHub today.",
+      "why": "Chimney is trending because their repository dsh-Go is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer",
-        "AI",
-        "Tooling"
+        "Developer"
       ]
     },
     {
-      "id": "teng-lin",
+      "id": "deepcoldy",
       "rank": "#09",
-      "name": "Teng Lin",
-      "username": "teng-lin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/737447?s=96&v=4",
-      "url": "https://github.com/teng-lin",
+      "name": "DeepCold",
+      "username": "deepcoldy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4",
+      "url": "https://github.com/deepcoldy",
       "popularRepository": {
-        "name": "notebooklm-py",
-        "url": "https://github.com/teng-lin/notebooklm-py",
-        "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capa…"
+        "name": "botmux",
+        "url": "https://github.com/deepcoldy/botmux",
+        "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
       },
-      "why": "Teng Lin is trending because their repository notebooklm-py is receiving visible attention on GitHub today.",
+      "why": "DeepCold is trending because their repository botmux is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "kim-em",
+      "id": "rubenfiszel",
       "rank": "#10",
-      "name": "Kim Morrison",
-      "username": "kim-em",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/477956?s=96&v=4",
-      "url": "https://github.com/kim-em",
-      "popularRepository": {
-        "name": "exotic-s4",
-        "url": "https://github.com/kim-em/exotic-s4",
-        "description": "Racing to a Lean formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincaré conjecture"
-      },
-      "why": "Kim Morrison is trending because their repository exotic-s4 is receiving visible attention on GitHub today.",
+      "name": "Ruben Fiszel",
+      "username": "rubenfiszel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/275584?s=96&v=4",
+      "url": "https://github.com/rubenfiszel",
+      "popularRepository": null,
+      "why": "Ruben Fiszel is trending because GitHub users are visiting and following their work today.",
       "tags": [
-        "Developer",
-        "AI"
+        "Developer"
       ]
     },
     {
-      "id": "lfnovo",
+      "id": "timetobuildbob",
       "rank": "#11",
-      "name": "Luis Novo",
-      "username": "lfnovo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/579178?s=96&v=4",
-      "url": "https://github.com/lfnovo",
-      "popularRepository": {
-        "name": "open-notebook",
-        "url": "https://github.com/lfnovo/open-notebook",
-        "description": "An Open Source implementation of Notebook LM with more flexibility and features"
-      },
-      "why": "Luis Novo is trending because their repository open-notebook is receiving visible attention on GitHub today.",
+      "name": "Bob",
+      "username": "TimeToBuildBob",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/189876176?s=96&v=4",
+      "url": "https://github.com/TimeToBuildBob",
+      "popularRepository": null,
+      "why": "Bob is trending because GitHub users are visiting and following their work today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "richiemcilroy",
+      "id": "wenyuchiou",
       "rank": "#12",
-      "name": "Richie McIlroy",
-      "username": "richiemcilroy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33632126?s=96&v=4",
-      "url": "https://github.com/richiemcilroy",
+      "name": "Wenyu Chiou",
+      "username": "WenyuChiou",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/162016108?s=96&v=4",
+      "url": "https://github.com/WenyuChiou",
       "popularRepository": {
-        "name": "Tov",
-        "url": "https://github.com/richiemcilroy/Tov",
-        "description": "A TypeScript-shaped language built for coding agents. It compiles to small, fast native binaries."
+        "name": "awesome-agentic-ai-zh",
+        "url": "https://github.com/WenyuChiou/awesome-agentic-ai-zh",
+        "description": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and…"
       },
-      "why": "Richie McIlroy is trending because their repository Tov is receiving visible attention on GitHub today.",
+      "why": "Wenyu Chiou is trending because their repository awesome-agentic-ai-zh is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "christian-byrne",
+      "id": "code-yeongyu",
       "rank": "#13",
-      "name": "Christian Byrne",
-      "username": "christian-byrne",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/72887196?s=96&v=4",
-      "url": "https://github.com/christian-byrne",
+      "name": "YeonGyu-Kim",
+      "username": "code-yeongyu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4",
+      "url": "https://github.com/code-yeongyu",
       "popularRepository": {
-        "name": "python-interpreter-node",
-        "url": "https://github.com/christian-byrne/python-interpreter-node",
-        "description": "Embed scripts into workflows. Alter the node's input/outputs with python. Debug live. ComfyUI OS"
+        "name": "oh-my-openagent",
+        "url": "https://github.com/code-yeongyu/oh-my-openagent",
+        "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
       },
-      "why": "Christian Byrne is trending because their repository python-interpreter-node is receiving visible attention on GitHub today.",
+      "why": "YeonGyu-Kim is trending because their repository oh-my-openagent is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "jay23606",
+      "rank": "#14",
+      "name": "Jay",
+      "username": "jay23606",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4602056?s=96&v=4",
+      "url": "https://github.com/jay23606",
+      "popularRepository": null,
+      "why": "Jay is trending because GitHub users are visiting and following their work today.",
       "tags": [
         "Developer"
-      ]
-    },
-    {
-      "id": "backnotprop",
-      "rank": "#14",
-      "name": "Michael Ramos",
-      "username": "backnotprop",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4",
-      "url": "https://github.com/backnotprop",
-      "popularRepository": {
-        "name": "plannotator",
-        "url": "https://github.com/backnotprop/plannotator",
-        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedba…"
-      },
-      "why": "Michael Ramos is trending because their repository plannotator is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
       ]
     }
   ]
