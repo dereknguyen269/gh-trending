@@ -1,5 +1,5 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-08T10:55:55.984Z",
+  "updatedAt": "2026-12-09T11:22:08.315Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
@@ -20,61 +20,8 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "koala73",
-      "rank": "#02",
-      "name": "Elie Habib",
-      "username": "koala73",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/996596?s=96&v=4",
-      "url": "https://github.com/koala73",
-      "popularRepository": {
-        "name": "worldmonitor",
-        "url": "https://github.com/koala73/worldmonitor",
-        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
-      },
-      "why": "Elie Habib is trending because their repository worldmonitor is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "kim-em",
-      "rank": "#03",
-      "name": "Kim Morrison",
-      "username": "kim-em",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/477956?s=96&v=4",
-      "url": "https://github.com/kim-em",
-      "popularRepository": {
-        "name": "lean-zip",
-        "url": "https://github.com/kim-em/lean-zip",
-        "description": "No popular repository description available."
-      },
-      "why": "Kim Morrison is trending because their repository lean-zip is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "derekross",
-      "rank": "#04",
-      "name": "Derek Ross",
-      "username": "derekross",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/755144?s=96&v=4",
-      "url": "https://github.com/derekross",
-      "popularRepository": {
-        "name": "omamobile",
-        "url": "https://github.com/derekross/omamobile",
-        "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…"
-      },
-      "why": "Derek Ross is trending because their repository omamobile is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
       "id": "hoangsvit",
-      "rank": "#05",
+      "rank": "#02",
       "name": "David Nguyen",
       "username": "hoangsvit",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11882322?s=96&v=4",
@@ -92,59 +39,38 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "hrydgard",
-      "rank": "#06",
-      "name": "Henrik Rydgård",
-      "username": "hrydgard",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/130929?s=96&v=4",
-      "url": "https://github.com/hrydgard",
+      "id": "koala73",
+      "rank": "#03",
+      "name": "Elie Habib",
+      "username": "koala73",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/996596?s=96&v=4",
+      "url": "https://github.com/koala73",
       "popularRepository": {
-        "name": "ppsspp",
-        "url": "https://github.com/hrydgard/ppsspp",
-        "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+        "name": "worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
       },
-      "why": "Henrik Rydgård is trending because their repository ppsspp is receiving visible attention on GitHub today.",
+      "why": "Elie Habib is trending because their repository worldmonitor is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "cassiiopeia",
-      "rank": "#07",
-      "name": "SUH SAECHAN",
-      "username": "Cassiiopeia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/83532821?s=96&v=4",
-      "url": "https://github.com/Cassiiopeia",
-      "popularRepository": {
-        "name": "pro-sejongpeia",
-        "url": "https://github.com/Cassiiopeia/pro-sejongpeia",
-        "description": "Pro Sejongpeia: 세종대 개발자들의 작은 유토피아 · A little utopia for Sejong developers · 세종대 로그인 API · 세종대학교 포털 인증 (Java/Spring Boot, Python, Node.js)"
-      },
-      "why": "SUH SAECHAN is trending because their repository pro-sejongpeia is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "ccch1mneyyy",
-      "rank": "#08",
-      "name": "Chimney",
-      "username": "ccch1mneyyy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
-      "url": "https://github.com/ccch1mneyyy",
-      "popularRepository": {
-        "name": "dsh-Go",
-        "url": "https://github.com/ccch1mneyyy/dsh-Go",
-        "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
-      },
-      "why": "Chimney is trending because their repository dsh-Go is receiving visible attention on GitHub today.",
+      "id": "jay23606",
+      "rank": "#04",
+      "name": "Jay",
+      "username": "jay23606",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4602056?s=96&v=4",
+      "url": "https://github.com/jay23606",
+      "popularRepository": null,
+      "why": "Jay is trending because GitHub users are visiting and following their work today.",
       "tags": [
         "Developer"
       ]
     },
     {
       "id": "deepcoldy",
-      "rank": "#09",
+      "rank": "#05",
       "name": "DeepCold",
       "username": "deepcoldy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4",
@@ -161,34 +87,98 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "rubenfiszel",
-      "rank": "#10",
-      "name": "Ruben Fiszel",
-      "username": "rubenfiszel",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/275584?s=96&v=4",
-      "url": "https://github.com/rubenfiszel",
-      "popularRepository": null,
-      "why": "Ruben Fiszel is trending because GitHub users are visiting and following their work today.",
+      "id": "derekross",
+      "rank": "#06",
+      "name": "Derek Ross",
+      "username": "derekross",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/755144?s=96&v=4",
+      "url": "https://github.com/derekross",
+      "popularRepository": {
+        "name": "omamobile",
+        "url": "https://github.com/derekross/omamobile",
+        "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in…"
+      },
+      "why": "Derek Ross is trending because their repository omamobile is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "hrydgard",
+      "rank": "#07",
+      "name": "Henrik Rydgård",
+      "username": "hrydgard",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130929?s=96&v=4",
+      "url": "https://github.com/hrydgard",
+      "popularRepository": {
+        "name": "ppsspp",
+        "url": "https://github.com/hrydgard/ppsspp",
+        "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+      },
+      "why": "Henrik Rydgård is trending because their repository ppsspp is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "timetobuildbob",
-      "rank": "#11",
-      "name": "Bob",
-      "username": "TimeToBuildBob",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/189876176?s=96&v=4",
-      "url": "https://github.com/TimeToBuildBob",
-      "popularRepository": null,
-      "why": "Bob is trending because GitHub users are visiting and following their work today.",
+      "id": "klarkxy",
+      "rank": "#08",
+      "name": "Klarkxy",
+      "username": "klarkxy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6316992?s=96&v=4",
+      "url": "https://github.com/klarkxy",
+      "popularRepository": {
+        "name": "gemini-pstack",
+        "url": "https://github.com/klarkxy/gemini-pstack",
+        "description": "Gemini App adaptation of Poteto's pstack: rigorous engineering playbooks, 24 principles, and cloud-sandbox verification"
+      },
+      "why": "Klarkxy is trending because their repository gemini-pstack is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer"
+        "Developer",
+        "Web"
+      ]
+    },
+    {
+      "id": "amir20",
+      "rank": "#09",
+      "name": "Amir Raminfar",
+      "username": "amir20",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/260667?s=96&v=4",
+      "url": "https://github.com/amir20",
+      "popularRepository": {
+        "name": "dozzle",
+        "url": "https://github.com/amir20/dozzle",
+        "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+      },
+      "why": "Amir Raminfar is trending because their repository dozzle is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "deusdata",
+      "rank": "#10",
+      "name": "Martin Vogel",
+      "username": "DeusData",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81762164?s=96&v=4",
+      "url": "https://github.com/DeusData",
+      "popularRepository": {
+        "name": "codebase-memory-mcp",
+        "url": "https://github.com/DeusData/codebase-memory-mcp",
+        "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP too…"
+      },
+      "why": "Martin Vogel is trending because their repository codebase-memory-mcp is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI",
+        "Data"
       ]
     },
     {
       "id": "wenyuchiou",
-      "rank": "#12",
+      "rank": "#11",
       "name": "Wenyu Chiou",
       "username": "WenyuChiou",
       "avatarUrl": "https://avatars.githubusercontent.com/u/162016108?s=96&v=4",
@@ -205,34 +195,56 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "code-yeongyu",
-      "rank": "#13",
-      "name": "YeonGyu-Kim",
-      "username": "code-yeongyu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11153873?s=96&v=4",
-      "url": "https://github.com/code-yeongyu",
+      "id": "ruvnet",
+      "rank": "#12",
+      "name": "rUv",
+      "username": "ruvnet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?s=96&v=4",
+      "url": "https://github.com/ruvnet",
       "popularRepository": {
-        "name": "oh-my-openagent",
-        "url": "https://github.com/code-yeongyu/oh-my-openagent",
-        "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+        "name": "RuView",
+        "url": "https://github.com/ruvnet/RuView",
+        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
       },
-      "why": "YeonGyu-Kim is trending because their repository oh-my-openagent is receiving visible attention on GitHub today.",
+      "why": "rUv is trending because their repository RuView is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "garrytan",
+      "rank": "#13",
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19957?s=96&v=4",
+      "url": "https://github.com/garrytan",
+      "popularRepository": {
+        "name": "gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+      },
+      "why": "Garry Tan is trending because their repository gstack is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "jay23606",
+      "id": "kim-em",
       "rank": "#14",
-      "name": "Jay",
-      "username": "jay23606",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4602056?s=96&v=4",
-      "url": "https://github.com/jay23606",
-      "popularRepository": null,
-      "why": "Jay is trending because GitHub users are visiting and following their work today.",
+      "name": "Kim Morrison",
+      "username": "kim-em",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/477956?s=96&v=4",
+      "url": "https://github.com/kim-em",
+      "popularRepository": {
+        "name": "exotic-s4",
+        "url": "https://github.com/kim-em/exotic-s4",
+        "description": "Racing to a Lean formalization of the claimed Khovanov-homology disproof of the smooth 4D Poincaré conjecture"
+      },
+      "why": "Kim Morrison is trending because their repository exotic-s4 is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer"
+        "Developer",
+        "AI"
       ]
     }
   ]
