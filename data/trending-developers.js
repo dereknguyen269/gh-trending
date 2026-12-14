@@ -1,148 +1,27 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-13T13:27:49.806Z",
+  "updatedAt": "2026-12-14T14:05:29.531Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "hrydgard",
-      "rank": "#01",
-      "name": "Henrik Rydgård",
-      "username": "hrydgard",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/130929?s=96&v=4",
-      "url": "https://github.com/hrydgard",
-      "popularRepository": {
-        "name": "ppsspp",
-        "url": "https://github.com/hrydgard/ppsspp",
-        "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
-      },
-      "why": "Henrik Rydgård is trending because their repository ppsspp is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "justvugg",
-      "rank": "#02",
-      "name": "Vincenzo Fornaro",
-      "username": "JustVugg",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13022503?s=96&v=4",
-      "url": "https://github.com/JustVugg",
-      "popularRepository": {
-        "name": "colibri",
-        "url": "https://github.com/JustVugg/colibri",
-        "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from…"
-      },
-      "why": "Vincenzo Fornaro is trending because their repository colibri is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "mervinpraison",
-      "rank": "#03",
-      "name": "Mervin Praison",
-      "username": "MervinPraison",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/454862?s=96&v=4",
-      "url": "https://github.com/MervinPraison",
-      "popularRepository": {
-        "name": "PraisonAI",
-        "url": "https://github.com/MervinPraison/PraisonAI",
-        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that …"
-      },
-      "why": "Mervin Praison is trending because their repository PraisonAI is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
       "id": "flaviomartil",
-      "rank": "#04",
+      "rank": "#01",
       "name": "Flávio Martil",
       "username": "flaviomartil",
       "avatarUrl": "https://avatars.githubusercontent.com/u/60192455?s=96&v=4",
       "url": "https://github.com/flaviomartil",
       "popularRepository": {
-        "name": "herdr-jev",
-        "url": "https://github.com/flaviomartil/herdr-jev",
-        "description": "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness"
+        "name": "personal-pin",
+        "url": "https://github.com/flaviomartil/personal-pin",
+        "description": "Claude Code mod that pins Artifacts and Remote Control (/rc) to a designated account while keeping inference on the active session account."
       },
-      "why": "Flávio Martil is trending because their repository herdr-jev is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "lidge-jun",
-      "rank": "#05",
-      "name": "JUN",
-      "username": "lidge-jun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/243035832?s=96&v=4",
-      "url": "https://github.com/lidge-jun",
-      "popularRepository": {
-        "name": "opencodex",
-        "url": "https://github.com/lidge-jun/opencodex",
-        "description": "Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK,…"
-      },
-      "why": "JUN is trending because their repository opencodex is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI",
-        "Web"
-      ]
-    },
-    {
-      "id": "mxsm",
-      "rank": "#06",
-      "name": "mxsm",
-      "username": "mxsm",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15797831?s=96&v=4",
-      "url": "https://github.com/mxsm",
-      "popularRepository": {
-        "name": "rocketmq-rust",
-        "url": "https://github.com/mxsm/rocketmq-rust",
-        "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
-      },
-      "why": "mxsm is trending because their repository rocketmq-rust is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "kevaundray",
-      "rank": "#07",
-      "name": "kevaundray",
-      "username": "kevaundray",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/37423678?s=96&v=4",
-      "url": "https://github.com/kevaundray",
-      "popularRepository": null,
-      "why": "kevaundray is trending because GitHub users are visiting and following their work today.",
+      "why": "Flávio Martil is trending because their repository personal-pin is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "vshulcz",
-      "rank": "#08",
-      "name": "Vlad Shulcz",
-      "username": "vshulcz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/99616188?s=96&v=4",
-      "url": "https://github.com/vshulcz",
-      "popularRepository": {
-        "name": "deja-vu",
-        "url": "https://github.com/vshulcz/deja-vu",
-        "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search."
-      },
-      "why": "Vlad Shulcz is trending because their repository deja-vu is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
       "id": "pacocartones",
-      "rank": "#09",
+      "rank": "#02",
       "name": "Paco Cartones",
       "username": "pacocartones",
       "avatarUrl": "https://avatars.githubusercontent.com/u/253313177?s=96&v=4",
@@ -160,26 +39,126 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "pengx17",
-      "rank": "#10",
-      "name": "Peng Xiao",
-      "username": "pengx17",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/584378?s=96&v=4",
-      "url": "https://github.com/pengx17",
+      "id": "kunchenguid",
+      "rank": "#03",
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3233006?s=96&v=4",
+      "url": "https://github.com/kunchenguid",
       "popularRepository": {
-        "name": "live2d-forge",
-        "url": "https://github.com/pengx17/live2d-forge",
-        "description": "Single-image to Live2D pipeline, pure-WebGPU interactive stage, and 27-gate automated QA."
+        "name": "firstmate",
+        "url": "https://github.com/kunchenguid/firstmate",
+        "description": "Talk to one agent. Ship with a crew."
       },
-      "why": "Peng Xiao is trending because their repository live2d-forge is receiving visible attention on GitHub today.",
+      "why": "Kun Chen is trending because their repository firstmate is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
-        "Web"
+        "AI"
+      ]
+    },
+    {
+      "id": "amelnagdy",
+      "rank": "#04",
+      "name": "Ahmed Nagdy",
+      "username": "amElnagdy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7650147?s=96&v=4",
+      "url": "https://github.com/amElnagdy",
+      "popularRepository": {
+        "name": "delegate-skills",
+        "url": "https://github.com/amElnagdy/delegate-skills",
+        "description": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer."
+      },
+      "why": "Ahmed Nagdy is trending because their repository delegate-skills is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "igorlukanin",
+      "rank": "#05",
+      "name": "Igor Lukanin",
+      "username": "igorlukanin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3852894?s=96&v=4",
+      "url": "https://github.com/igorlukanin",
+      "popularRepository": null,
+      "why": "Igor Lukanin is trending because GitHub users are visiting and following their work today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "mvanhorn",
+      "rank": "#06",
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
+      "url": "https://github.com/mvanhorn",
+      "popularRepository": {
+        "name": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+      },
+      "why": "Matt Van Horn is trending because their repository last30days-skill is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "chthollyphile",
+      "rank": "#07",
+      "name": "冬霧",
+      "username": "chthollyphile",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30263107?s=96&v=4",
+      "url": "https://github.com/chthollyphile",
+      "popularRepository": {
+        "name": "folia-major",
+        "url": "https://github.com/chthollyphile/folia-major",
+        "description": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featur…"
+      },
+      "why": "冬霧 is trending because their repository folia-major is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "deanchensj",
+      "rank": "#08",
+      "name": "Shangjie Chen",
+      "username": "DeanChensj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9414763?s=96&v=4",
+      "url": "https://github.com/DeanChensj",
+      "popularRepository": {
+        "name": "jiangshan-map",
+        "url": "https://github.com/DeanChensj/jiangshan-map",
+        "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-…"
+      },
+      "why": "Shangjie Chen is trending because their repository jiangshan-map is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "hrydgard",
+      "rank": "#09",
+      "name": "Henrik Rydgård",
+      "username": "hrydgard",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130929?s=96&v=4",
+      "url": "https://github.com/hrydgard",
+      "popularRepository": {
+        "name": "ppsspp",
+        "url": "https://github.com/hrydgard/ppsspp",
+        "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
+      },
+      "why": "Henrik Rydgård is trending because their repository ppsspp is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
       ]
     },
     {
       "id": "ccch1mneyyy",
-      "rank": "#11",
+      "rank": "#10",
       "name": "Chimney",
       "username": "ccch1mneyyy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
@@ -195,35 +174,36 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "lalalune",
-      "rank": "#12",
-      "name": "Shaw",
-      "username": "lalalune",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18633264?s=96&v=4",
-      "url": "https://github.com/lalalune",
+      "id": "lnpandy",
+      "rank": "#11",
+      "name": "LNP",
+      "username": "LNPANDY",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/90243050?s=96&v=4",
+      "url": "https://github.com/LNPANDY",
       "popularRepository": {
-        "name": "hyperliquid-source",
-        "url": "https://github.com/lalalune/hyperliquid-source",
-        "description": "Independent Hyperliquid reconstruction research: verified binary evidence, pinned source references, and reproducible static analysis."
+        "name": "NX2Apple",
+        "url": "https://github.com/LNPANDY/NX2Apple",
+        "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
       },
-      "why": "Shaw is trending because their repository hyperliquid-source is receiving visible attention on GitHub today.",
+      "why": "LNP is trending because their repository NX2Apple is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer"
+        "Developer",
+        "Web"
       ]
     },
     {
-      "id": "777genius",
-      "rank": "#13",
-      "name": "Илия",
-      "username": "777genius",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13103045?s=96&v=4",
-      "url": "https://github.com/777genius",
+      "id": "samcorcos",
+      "rank": "#12",
+      "name": "Sam Corcos",
+      "username": "samcorcos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2626231?s=96&v=4",
+      "url": "https://github.com/samcorcos",
       "popularRepository": {
-        "name": "agent-teams-ai",
-        "url": "https://github.com/777genius/agent-teams-ai",
-        "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+        "name": "legatum",
+        "url": "https://github.com/samcorcos/legatum",
+        "description": "No popular repository description available."
       },
-      "why": "Илия is trending because their repository agent-teams-ai is receiving visible attention on GitHub today.",
+      "why": "Sam Corcos is trending because their repository legatum is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
@@ -231,7 +211,7 @@ window.trendingDevelopers = {
     },
     {
       "id": "tt-a1i",
-      "rank": "#14",
+      "rank": "#13",
       "name": "tt-a1i",
       "username": "tt-a1i",
       "avatarUrl": "https://avatars.githubusercontent.com/u/53142663?s=96&v=4",
@@ -242,6 +222,23 @@ window.trendingDevelopers = {
         "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an…"
       },
       "why": "tt-a1i is trending because their repository archify is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "justvugg",
+      "rank": "#14",
+      "name": "Vincenzo Fornaro",
+      "username": "JustVugg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13022503?s=96&v=4",
+      "url": "https://github.com/JustVugg",
+      "popularRepository": {
+        "name": "colibri",
+        "url": "https://github.com/JustVugg/colibri",
+        "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from…"
+      },
+      "why": "Vincenzo Fornaro is trending because their repository colibri is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
