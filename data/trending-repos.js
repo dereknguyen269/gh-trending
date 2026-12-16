@@ -1,176 +1,25 @@
 window.trendingRepos = {
-  "updatedAt": "2026-12-15T19:31:22.763Z",
+  "updatedAt": "2026-12-16T11:44:21.556Z",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
-      "id": "decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "title": "BitterSecurity / Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 15566,
-      "forks": 2795,
-      "starsToday": 1689,
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "rank": "#01",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Python",
-        "AI"
-      ]
-    },
-    {
-      "id": "hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "title": "heygen-com / hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "stars": 106407,
-      "forks": 10065,
-      "starsToday": 3188,
-      "url": "https://github.com/heygen-com/hyperframes",
-      "rank": "#02",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving TypeScript repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "TypeScript",
-        "AI",
-        "Open source"
-      ]
-    },
-    {
-      "id": "hermes-agent",
-      "owner": "NousResearch",
-      "name": "hermes-agent",
-      "title": "NousResearch / hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars": 272892,
-      "forks": 62539,
-      "starsToday": 671,
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "rank": "#03",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Python",
-        "AI"
-      ]
-    },
-    {
-      "id": "horizon",
-      "owner": "horizon-rust",
-      "name": "horizon",
-      "title": "horizon-rust / horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "stars": 13810,
-      "forks": 2546,
-      "starsToday": 1215,
-      "url": "https://github.com/horizon-rust/horizon",
-      "rank": "#04",
-      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
-      "fit": "Developers evaluating fast-moving Rust repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Rust"
-      ]
-    },
-    {
-      "id": "hentai-park",
-      "owner": "twobirdsfly",
-      "name": "Hentai-Park",
-      "title": "twobirdsfly / Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "stars": 17205,
-      "forks": 2012,
-      "starsToday": 2655,
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "rank": "#05",
-      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
-      "fit": "Developers evaluating fast-moving TypeScript repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "TypeScript",
-        "AI"
-      ]
-    },
-    {
-      "id": "superpowers",
-      "owner": "obra",
-      "name": "superpowers",
-      "title": "obra / superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 338403,
-      "forks": 30200,
-      "starsToday": 589,
-      "url": "https://github.com/obra/superpowers",
-      "rank": "#06",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving Shell repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Shell",
-        "AI"
-      ]
-    },
-    {
-      "id": "context-mode",
-      "owner": "mksglu",
-      "name": "context-mode",
-      "title": "mksglu / context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "id": "plugins",
+      "owner": "openai",
+      "name": "plugins",
+      "title": "openai / plugins",
+      "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 41052,
-      "forks": 2718,
-      "starsToday": 970,
-      "url": "https://github.com/mksglu/context-mode",
-      "rank": "#07",
+      "stars": 9481,
+      "forks": 1220,
+      "starsToday": 621,
+      "url": "https://github.com/openai/plugins",
+      "rank": "#01",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving JavaScript repositories and deciding what deserves a deeper look.",
       "tags": [
         "JavaScript",
         "AI",
         "Plugin"
-      ]
-    },
-    {
-      "id": "kronos",
-      "owner": "shiyu-coder",
-      "name": "Kronos",
-      "title": "shiyu-coder / Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "stars": 49400,
-      "forks": 8272,
-      "starsToday": 109,
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "rank": "#08",
-      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
-      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Python"
-      ]
-    },
-    {
-      "id": "skills",
-      "owner": "mattpocock",
-      "name": "skills",
-      "title": "mattpocock / skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 348079,
-      "forks": 29567,
-      "starsToday": 904,
-      "url": "https://github.com/mattpocock/skills",
-      "rank": "#09",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving Shell repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Shell",
-        "AI"
       ]
     },
     {
@@ -180,11 +29,11 @@ window.trendingRepos = {
       "title": "danieldaeschle / rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars": 1704,
-      "forks": 204,
-      "starsToday": 616,
+      "stars": 2227,
+      "forks": 260,
+      "starsToday": 830,
       "url": "https://github.com/danieldaeschle/rusty-teams",
-      "rank": "#10",
+      "rank": "#02",
       "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
       "fit": "Developers evaluating fast-moving Rust repositories and deciding what deserves a deeper look.",
       "tags": [
@@ -192,23 +41,194 @@ window.trendingRepos = {
       ]
     },
     {
-      "id": "plugins",
-      "owner": "openai",
-      "name": "plugins",
-      "title": "openai / plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 9074,
-      "forks": 1181,
-      "starsToday": 232,
-      "url": "https://github.com/openai/plugins",
-      "rank": "#11",
+      "id": "hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "title": "heygen-com / hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 107778,
+      "forks": 10152,
+      "starsToday": 2126,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "rank": "#03",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving JavaScript repositories and deciding what deserves a deeper look.",
+      "fit": "Developers evaluating fast-moving TypeScript repositories and deciding what deserves a deeper look.",
       "tags": [
-        "JavaScript",
+        "TypeScript",
+        "AI",
+        "Open source"
+      ]
+    },
+    {
+      "id": "claude-code-best-practice",
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "title": "shanraisshan / claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 70665,
+      "forks": 6988,
+      "starsToday": 160,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": "#04",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving HTML repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "HTML",
+        "AI"
+      ]
+    },
+    {
+      "id": "skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "title": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 348964,
+      "forks": 29640,
+      "starsToday": 1313,
+      "url": "https://github.com/mattpocock/skills",
+      "rank": "#05",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Shell repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Shell",
+        "AI"
+      ]
+    },
+    {
+      "id": "decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "title": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 17157,
+      "forks": 3043,
+      "starsToday": 2615,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": "#06",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "passenger",
+      "owner": "Zaneris",
+      "name": "passenger",
+      "title": "Zaneris / passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars": 1658,
+      "forks": 119,
+      "starsToday": 521,
+      "url": "https://github.com/Zaneris/passenger",
+      "rank": "#07",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving C# repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "C#",
+        "AI",
+        "Open source"
+      ]
+    },
+    {
+      "id": "horizon",
+      "owner": "horizon-rust",
+      "name": "horizon",
+      "title": "horizon-rust / horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 14461,
+      "forks": 2583,
+      "starsToday": 1040,
+      "url": "https://github.com/horizon-rust/horizon",
+      "rank": "#08",
+      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
+      "fit": "Developers evaluating fast-moving Rust repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Rust"
+      ]
+    },
+    {
+      "id": "production-agentic-rag-course",
+      "owner": "jamwithai",
+      "name": "production-agentic-rag-course",
+      "title": "jamwithai / production-agentic-rag-course",
+      "description": "No repository description available.",
+      "language": "Python",
+      "stars": 10684,
+      "forks": 2332,
+      "starsToday": 170,
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "rank": "#09",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "vllm-ascend",
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "title": "vllm-project / vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3291,
+      "forks": 3045,
+      "starsToday": 6,
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "rank": "#10",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Python",
         "AI",
         "Plugin"
+      ]
+    },
+    {
+      "id": "trivy",
+      "owner": "aquasecurity",
+      "name": "trivy",
+      "title": "aquasecurity / trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40297,
+      "forks": 1049,
+      "starsToday": 48,
+      "url": "https://github.com/aquasecurity/trivy",
+      "rank": "#11",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Go repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Go",
+        "AI"
+      ]
+    },
+    {
+      "id": "fiber",
+      "owner": "gofiber",
+      "name": "fiber",
+      "title": "gofiber / fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40459,
+      "forks": 2288,
+      "starsToday": 27,
+      "url": "https://github.com/gofiber/fiber",
+      "rank": "#12",
+      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
+      "fit": "Developers evaluating fast-moving Go repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Go"
       ]
     }
   ]

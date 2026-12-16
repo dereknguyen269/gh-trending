@@ -1,5 +1,5 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-15T19:31:22.763Z",
+  "updatedAt": "2026-12-16T11:44:21.556Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
