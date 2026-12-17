@@ -1,27 +1,10 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-16T11:44:21.556Z",
+  "updatedAt": "2026-12-17T05:52:28.823Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "flaviomartil",
-      "rank": "#01",
-      "name": "Flávio Martil",
-      "username": "flaviomartil",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/60192455?s=96&v=4",
-      "url": "https://github.com/flaviomartil",
-      "popularRepository": {
-        "name": "personal-pin",
-        "url": "https://github.com/flaviomartil/personal-pin",
-        "description": "Claude Code mod that pins Artifacts and Remote Control (/rc) to a designated account while keeping inference on the active session account."
-      },
-      "why": "Flávio Martil is trending because their repository personal-pin is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
       "id": "danielmeppiel",
-      "rank": "#02",
+      "rank": "#01",
       "name": "Daniel Meppiel",
       "username": "danielmeppiel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51440732?s=96&v=4",
@@ -38,21 +21,8 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "igorlukanin",
-      "rank": "#03",
-      "name": "Igor Lukanin",
-      "username": "igorlukanin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3852894?s=96&v=4",
-      "url": "https://github.com/igorlukanin",
-      "popularRepository": null,
-      "why": "Igor Lukanin is trending because GitHub users are visiting and following their work today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
       "id": "backnotprop",
-      "rank": "#04",
+      "rank": "#02",
       "name": "Michael Ramos",
       "username": "backnotprop",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4",
@@ -69,8 +39,26 @@ window.trendingDevelopers = {
       ]
     },
     {
+      "id": "magnus919",
+      "rank": "#03",
+      "name": "Magnus Hedemark",
+      "username": "magnus919",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/942000?s=96&v=4",
+      "url": "https://github.com/magnus919",
+      "popularRepository": {
+        "name": "agent-skills",
+        "url": "https://github.com/magnus919/agent-skills",
+        "description": "Curated collection of AI agent skills for Hermes and other agent frameworks"
+      },
+      "why": "Magnus Hedemark is trending because their repository agent-skills is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
       "id": "shiaho777",
-      "rank": "#05",
+      "rank": "#04",
       "name": "shiaho",
       "username": "shiaho777",
       "avatarUrl": "https://avatars.githubusercontent.com/u/222622008?s=96&v=4",
@@ -88,136 +76,123 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "mattt",
+      "id": "garrytan",
+      "rank": "#05",
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19957?s=96&v=4",
+      "url": "https://github.com/garrytan",
+      "popularRepository": {
+        "name": "gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+      },
+      "why": "Garry Tan is trending because their repository gstack is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "tenderlove",
       "rank": "#06",
-      "name": "Mattt",
-      "username": "mattt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7659?s=96&v=4",
-      "url": "https://github.com/mattt",
+      "name": "Aaron Patterson",
+      "username": "tenderlove",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3124?s=96&v=4",
+      "url": "https://github.com/tenderlove",
       "popularRepository": {
-        "name": "mdexclude",
-        "url": "https://github.com/mattt/mdexclude",
-        "description": "Exclude folders from Spotlight indexing on macOS"
+        "name": "zruby",
+        "url": "https://github.com/tenderlove/zruby",
+        "description": "A Ruby implementation in Zig"
       },
-      "why": "Mattt is trending because their repository mdexclude is receiving visible attention on GitHub today.",
+      "why": "Aaron Patterson is trending because their repository zruby is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "cryppadotta",
+      "id": "ranxianglei",
       "rank": "#07",
-      "name": "Dotta",
-      "username": "cryppadotta",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34892728?s=96&v=4",
-      "url": "https://github.com/cryppadotta",
-      "popularRepository": null,
-      "why": "Dotta is trending because GitHub users are visiting and following their work today.",
+      "name": "ranxianglei",
+      "username": "ranxianglei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12445698?s=96&v=4",
+      "url": "https://github.com/ranxianglei",
+      "popularRepository": {
+        "name": "billion-context",
+        "url": "https://github.com/ranxianglei/billion-context",
+        "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), bi…"
+      },
+      "why": "ranxianglei is trending because their repository billion-context is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "lnpandy",
+      "id": "timoncool",
       "rank": "#08",
-      "name": "LNP",
-      "username": "LNPANDY",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/90243050?s=96&v=4",
-      "url": "https://github.com/LNPANDY",
+      "name": "Ilya (Nerual Dreming) Timonin",
+      "username": "timoncool",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26026304?s=96&v=4",
+      "url": "https://github.com/timoncool",
       "popularRepository": {
-        "name": "NX2Apple",
-        "url": "https://github.com/LNPANDY/NX2Apple",
-        "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
+        "name": "YuE2-Studio",
+        "url": "https://github.com/timoncool/YuE2-Studio",
+        "description": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Wind…"
       },
-      "why": "LNP is trending because their repository NX2Apple is receiving visible attention on GitHub today.",
+      "why": "Ilya (Nerual Dreming) Timonin is trending because their repository YuE2-Studio is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "liguobao",
+      "rank": "#09",
+      "name": "李国宝",
+      "username": "liguobao",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10910802?s=96&v=4",
+      "url": "https://github.com/liguobao",
+      "popularRepository": {
+        "name": "ds-harness-remote",
+        "url": "https://github.com/liguobao/ds-harness-remote",
+        "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek H…"
+      },
+      "why": "李国宝 is trending because their repository ds-harness-remote is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "Web"
       ]
     },
     {
-      "id": "deanchensj",
-      "rank": "#09",
-      "name": "Shangjie Chen",
-      "username": "DeanChensj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/9414763?s=96&v=4",
-      "url": "https://github.com/DeanChensj",
-      "popularRepository": {
-        "name": "jiangshan-map",
-        "url": "https://github.com/DeanChensj/jiangshan-map",
-        "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-…"
-      },
-      "why": "Shangjie Chen is trending because their repository jiangshan-map is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "mxsm",
+      "id": "cryppadotta",
       "rank": "#10",
-      "name": "mxsm",
-      "username": "mxsm",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15797831?s=96&v=4",
-      "url": "https://github.com/mxsm",
+      "name": "Dotta",
+      "username": "cryppadotta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34892728?s=96&v=4",
+      "url": "https://github.com/cryppadotta",
       "popularRepository": {
-        "name": "rocketmq-rust",
-        "url": "https://github.com/mxsm/rocketmq-rust",
-        "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+        "name": "scryfall-mcp",
+        "url": "https://github.com/cryppadotta/scryfall-mcp",
+        "description": "A mcp server for interacting with the Scryfall Magic The Gathering API"
       },
-      "why": "mxsm is trending because their repository rocketmq-rust is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "hrydgard",
-      "rank": "#11",
-      "name": "Henrik Rydgård",
-      "username": "hrydgard",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/130929?s=96&v=4",
-      "url": "https://github.com/hrydgard",
-      "popularRepository": {
-        "name": "ppsspp",
-        "url": "https://github.com/hrydgard/ppsspp",
-        "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJ…"
-      },
-      "why": "Henrik Rydgård is trending because their repository ppsspp is receiving visible attention on GitHub today.",
+      "why": "Dotta is trending because their repository scryfall-mcp is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "magnus919",
-      "rank": "#12",
-      "name": "Magnus Hedemark",
-      "username": "magnus919",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/942000?s=96&v=4",
-      "url": "https://github.com/magnus919",
+      "id": "mvanhorn",
+      "rank": "#11",
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
+      "url": "https://github.com/mvanhorn",
       "popularRepository": {
-        "name": "agent-skills",
-        "url": "https://github.com/magnus919/agent-skills",
-        "description": "Curated collection of AI agent skills for Hermes and other agent frameworks"
+        "name": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
       },
-      "why": "Magnus Hedemark is trending because their repository agent-skills is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "kunchenguid",
-      "rank": "#13",
-      "name": "Kun Chen",
-      "username": "kunchenguid",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3233006?s=96&v=4",
-      "url": "https://github.com/kunchenguid",
-      "popularRepository": {
-        "name": "firstmate",
-        "url": "https://github.com/kunchenguid/firstmate",
-        "description": "Talk to one agent. Ship with a crew."
-      },
-      "why": "Kun Chen is trending because their repository firstmate is receiving visible attention on GitHub today.",
+      "why": "Matt Van Horn is trending because their repository last30days-skill is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
@@ -225,7 +200,7 @@ window.trendingDevelopers = {
     },
     {
       "id": "amelnagdy",
-      "rank": "#14",
+      "rank": "#12",
       "name": "Ahmed Nagdy",
       "username": "amElnagdy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7650147?s=96&v=4",
@@ -239,6 +214,41 @@ window.trendingDevelopers = {
       "tags": [
         "Developer",
         "AI"
+      ]
+    },
+    {
+      "id": "flaviomartil",
+      "rank": "#13",
+      "name": "Flávio Martil",
+      "username": "flaviomartil",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60192455?s=96&v=4",
+      "url": "https://github.com/flaviomartil",
+      "popularRepository": {
+        "name": "personal-pin",
+        "url": "https://github.com/flaviomartil/personal-pin",
+        "description": "Claude Code mod that pins Artifacts and Remote Control (/rc) to a designated account while keeping inference on the active session account."
+      },
+      "why": "Flávio Martil is trending because their repository personal-pin is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "lnpandy",
+      "rank": "#14",
+      "name": "LNP",
+      "username": "LNPANDY",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/90243050?s=96&v=4",
+      "url": "https://github.com/LNPANDY",
+      "popularRepository": {
+        "name": "NX2Apple",
+        "url": "https://github.com/LNPANDY/NX2Apple",
+        "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
+      },
+      "why": "LNP is trending because their repository NX2Apple is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Web"
       ]
     }
   ]
