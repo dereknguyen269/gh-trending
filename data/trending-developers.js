@@ -1,10 +1,46 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-17T05:52:28.823Z",
+  "updatedAt": "2026-12-18T05:23:28.252Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "danielmeppiel",
+      "id": "mxsm",
       "rank": "#01",
+      "name": "mxsm",
+      "username": "mxsm",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15797831?s=96&v=4",
+      "url": "https://github.com/mxsm",
+      "popularRepository": {
+        "name": "rocketmq-rust",
+        "url": "https://github.com/mxsm/rocketmq-rust",
+        "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+      },
+      "why": "mxsm is trending because their repository rocketmq-rust is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "eugenioenko",
+      "rank": "#02",
+      "name": "Eugene Yakhnenko",
+      "username": "eugenioenko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17834212?s=96&v=4",
+      "url": "https://github.com/eugenioenko",
+      "popularRepository": {
+        "name": "ttt",
+        "url": "https://github.com/eugenioenko/ttt",
+        "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. S…"
+      },
+      "why": "Eugene Yakhnenko is trending because their repository ttt is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Tooling"
+      ]
+    },
+    {
+      "id": "danielmeppiel",
+      "rank": "#03",
       "name": "Daniel Meppiel",
       "username": "danielmeppiel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51440732?s=96&v=4",
@@ -21,73 +57,35 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "backnotprop",
-      "rank": "#02",
-      "name": "Michael Ramos",
-      "username": "backnotprop",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7244317?s=96&v=4",
-      "url": "https://github.com/backnotprop",
-      "popularRepository": {
-        "name": "pstack",
-        "url": "https://github.com/backnotprop/pstack",
-        "description": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering"
-      },
-      "why": "Michael Ramos is trending because their repository pstack is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "magnus919",
-      "rank": "#03",
-      "name": "Magnus Hedemark",
-      "username": "magnus919",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/942000?s=96&v=4",
-      "url": "https://github.com/magnus919",
-      "popularRepository": {
-        "name": "agent-skills",
-        "url": "https://github.com/magnus919/agent-skills",
-        "description": "Curated collection of AI agent skills for Hermes and other agent frameworks"
-      },
-      "why": "Magnus Hedemark is trending because their repository agent-skills is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "shiaho777",
+      "id": "kim-em",
       "rank": "#04",
-      "name": "shiaho",
-      "username": "shiaho777",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/222622008?s=96&v=4",
-      "url": "https://github.com/shiaho777",
+      "name": "Kim Morrison",
+      "username": "kim-em",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/477956?s=96&v=4",
+      "url": "https://github.com/kim-em",
       "popularRepository": {
-        "name": "web-to-app",
-        "url": "https://github.com/shiaho777/web-to-app",
-        "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone"
+        "name": "asm_extern",
+        "url": "https://github.com/kim-em/asm_extern",
+        "description": "Verified assembly behind Lean's @[extern], checked with Kraken"
       },
-      "why": "shiaho is trending because their repository web-to-app is receiving visible attention on GitHub today.",
+      "why": "Kim Morrison is trending because their repository asm_extern is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer",
-        "Tooling",
-        "Web"
+        "Developer"
       ]
     },
     {
-      "id": "garrytan",
+      "id": "zhukunpenglinyutong",
       "rank": "#05",
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19957?s=96&v=4",
-      "url": "https://github.com/garrytan",
+      "name": "朱昆鹏",
+      "username": "zhukunpenglinyutong",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31264015?s=96&v=4",
+      "url": "https://github.com/zhukunpenglinyutong",
       "popularRepository": {
-        "name": "gstack",
-        "url": "https://github.com/garrytan/gstack",
-        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+        "name": "jetbrains-cc-gui",
+        "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
+        "description": "Jetbrains Claude Code and Codex GUI Plugin"
       },
-      "why": "Garry Tan is trending because their repository gstack is receiving visible attention on GitHub today.",
+      "why": "朱昆鹏 is trending because their repository jetbrains-cc-gui is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
@@ -128,8 +126,64 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "timoncool",
+      "id": "shiaho777",
       "rank": "#08",
+      "name": "shiaho",
+      "username": "shiaho777",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/222622008?s=96&v=4",
+      "url": "https://github.com/shiaho777",
+      "popularRepository": {
+        "name": "web-to-app",
+        "url": "https://github.com/shiaho777/web-to-app",
+        "description": "The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone"
+      },
+      "why": "shiaho is trending because their repository web-to-app is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Tooling",
+        "Web"
+      ]
+    },
+    {
+      "id": "t8y2",
+      "rank": "#09",
+      "name": "t8y2",
+      "username": "t8y2",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?s=96&v=4",
+      "url": "https://github.com/t8y2",
+      "popularRepository": {
+        "name": "dbx",
+        "url": "https://github.com/t8y2/dbx",
+        "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…"
+      },
+      "why": "t8y2 is trending because their repository dbx is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Data"
+      ]
+    },
+    {
+      "id": "bigpizzav3",
+      "rank": "#10",
+      "name": "BigPizzaV3",
+      "username": "BigPizzaV3",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/237402563?s=96&v=4",
+      "url": "https://github.com/BigPizzaV3",
+      "popularRepository": {
+        "name": "CodexPlusPlus",
+        "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
+        "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服"
+      },
+      "why": "BigPizzaV3 is trending because their repository CodexPlusPlus is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI",
+        "Tooling"
+      ]
+    },
+    {
+      "id": "timoncool",
+      "rank": "#11",
       "name": "Ilya (Nerual Dreming) Timonin",
       "username": "timoncool",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26026304?s=96&v=4",
@@ -146,109 +200,56 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "liguobao",
-      "rank": "#09",
-      "name": "李国宝",
-      "username": "liguobao",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10910802?s=96&v=4",
-      "url": "https://github.com/liguobao",
-      "popularRepository": {
-        "name": "ds-harness-remote",
-        "url": "https://github.com/liguobao/ds-harness-remote",
-        "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek H…"
-      },
-      "why": "李国宝 is trending because their repository ds-harness-remote is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
-      ]
-    },
-    {
-      "id": "cryppadotta",
-      "rank": "#10",
-      "name": "Dotta",
-      "username": "cryppadotta",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/34892728?s=96&v=4",
-      "url": "https://github.com/cryppadotta",
-      "popularRepository": {
-        "name": "scryfall-mcp",
-        "url": "https://github.com/cryppadotta/scryfall-mcp",
-        "description": "A mcp server for interacting with the Scryfall Magic The Gathering API"
-      },
-      "why": "Dotta is trending because their repository scryfall-mcp is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "mvanhorn",
-      "rank": "#11",
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
-      "url": "https://github.com/mvanhorn",
-      "popularRepository": {
-        "name": "last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
-      },
-      "why": "Matt Van Horn is trending because their repository last30days-skill is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "amelnagdy",
+      "id": "iqui27",
       "rank": "#12",
-      "name": "Ahmed Nagdy",
-      "username": "amElnagdy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/7650147?s=96&v=4",
-      "url": "https://github.com/amElnagdy",
+      "name": "Henrique Rocha",
+      "username": "iqui27",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44658254?s=96&v=4",
+      "url": "https://github.com/iqui27",
       "popularRepository": {
-        "name": "design-hillclimb",
-        "url": "https://github.com/amElnagdy/design-hillclimb",
-        "description": "Improve a UI screen in rounds: a council of other AI models scores screenshots, your agent fixes what they find, and a fix that loses is …"
+        "name": "nuvio-native-legacy",
+        "url": "https://github.com/iqui27/nuvio-native-legacy",
+        "description": "Unofficial native Nuvio client for LG webOS 3+, Samsung Tizen 4+, GoogleTV 7+. C/SDL2/GLES2 on LG and on Samsung (native .tpk, Tizen 4.0-…"
       },
-      "why": "Ahmed Nagdy is trending because their repository design-hillclimb is receiving visible attention on GitHub today.",
+      "why": "Henrique Rocha is trending because their repository nuvio-native-legacy is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Web"
+      ]
+    },
+    {
+      "id": "walidboulanouar",
+      "rank": "#13",
+      "name": "Boulanouar Walid",
+      "username": "walidboulanouar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72222865?s=96&v=4",
+      "url": "https://github.com/walidboulanouar",
+      "popularRepository": {
+        "name": "freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+      },
+      "why": "Boulanouar Walid is trending because their repository freefall is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "flaviomartil",
-      "rank": "#13",
-      "name": "Flávio Martil",
-      "username": "flaviomartil",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/60192455?s=96&v=4",
-      "url": "https://github.com/flaviomartil",
+      "id": "ccch1mneyyy",
+      "rank": "#14",
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
+      "url": "https://github.com/ccch1mneyyy",
       "popularRepository": {
-        "name": "personal-pin",
-        "url": "https://github.com/flaviomartil/personal-pin",
-        "description": "Claude Code mod that pins Artifacts and Remote Control (/rc) to a designated account while keeping inference on the active session account."
+        "name": "dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
       },
-      "why": "Flávio Martil is trending because their repository personal-pin is receiving visible attention on GitHub today.",
+      "why": "Chimney is trending because their repository dsh-Go is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
-      ]
-    },
-    {
-      "id": "lnpandy",
-      "rank": "#14",
-      "name": "LNP",
-      "username": "LNPANDY",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/90243050?s=96&v=4",
-      "url": "https://github.com/LNPANDY",
-      "popularRepository": {
-        "name": "NX2Apple",
-        "url": "https://github.com/LNPANDY/NX2Apple",
-        "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
-      },
-      "why": "LNP is trending because their repository NX2Apple is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
       ]
     }
   ]
