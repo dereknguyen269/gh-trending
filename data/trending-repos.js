@@ -1,7 +1,45 @@
 window.trendingRepos = {
-  "updatedAt": "2026-12-18T05:23:28.252Z",
+  "updatedAt": "2026-12-19T05:12:38.803Z",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
+    {
+      "id": "skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "title": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 352217,
+      "forks": 29861,
+      "starsToday": 1243,
+      "url": "https://github.com/mattpocock/skills",
+      "rank": "#01",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Shell repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Shell",
+        "AI"
+      ]
+    },
+    {
+      "id": "cinetic",
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "title": "Leonxlnx / cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 4224,
+      "forks": 286,
+      "starsToday": 677,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rank": "#02",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving TypeScript repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "TypeScript",
+        "AI"
+      ]
+    },
     {
       "id": "plugins",
       "owner": "openai",
@@ -9,11 +47,11 @@ window.trendingRepos = {
       "title": "openai / plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 11483,
-      "forks": 1351,
-      "starsToday": 1248,
+      "stars": 12075,
+      "forks": 1413,
+      "starsToday": 1136,
       "url": "https://github.com/openai/plugins",
-      "rank": "#01",
+      "rank": "#03",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving JavaScript repositories and deciding what deserves a deeper look.",
       "tags": [
@@ -23,41 +61,21 @@ window.trendingRepos = {
       ]
     },
     {
-      "id": "skills",
-      "owner": "mattpocock",
-      "name": "skills",
-      "title": "mattpocock / skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars": 351108,
-      "forks": 29768,
-      "starsToday": 1347,
-      "url": "https://github.com/mattpocock/skills",
-      "rank": "#02",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving Shell repositories and deciding what deserves a deeper look.",
+      "id": "php-src",
+      "owner": "php",
+      "name": "php-src",
+      "title": "php / php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "stars": 42003,
+      "forks": 8566,
+      "starsToday": 24,
+      "url": "https://github.com/php/php-src",
+      "rank": "#04",
+      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
+      "fit": "Developers evaluating fast-moving C repositories and deciding what deserves a deeper look.",
       "tags": [
-        "Shell",
-        "AI"
-      ]
-    },
-    {
-      "id": "claude-code-best-practice",
-      "owner": "shanraisshan",
-      "name": "claude-code-best-practice",
-      "title": "shanraisshan / claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "stars": 72757,
-      "forks": 7110,
-      "starsToday": 1265,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "rank": "#03",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving HTML repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "HTML",
-        "AI"
+        "C"
       ]
     },
     {
@@ -67,52 +85,16 @@ window.trendingRepos = {
       "title": "google-gemini / gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 6134,
-      "forks": 651,
-      "starsToday": 265,
+      "stars": 6649,
+      "forks": 682,
+      "starsToday": 718,
       "url": "https://github.com/google-gemini/gemini-skills",
-      "rank": "#04",
+      "rank": "#05",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
       "tags": [
         "Python",
         "AI"
-      ]
-    },
-    {
-      "id": "rusty-teams",
-      "owner": "danieldaeschle",
-      "name": "rusty-teams",
-      "title": "danieldaeschle / rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars": 3107,
-      "forks": 331,
-      "starsToday": 670,
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "rank": "#05",
-      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
-      "fit": "Developers evaluating fast-moving Rust repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Rust"
-      ]
-    },
-    {
-      "id": "fiber",
-      "owner": "gofiber",
-      "name": "fiber",
-      "title": "gofiber / fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "stars": 41024,
-      "forks": 2251,
-      "starsToday": 385,
-      "url": "https://github.com/gofiber/fiber",
-      "rank": "#06",
-      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
-      "fit": "Developers evaluating fast-moving Go repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Go"
       ]
     },
     {
@@ -122,15 +104,93 @@ window.trendingRepos = {
       "title": "commaai / openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars": 65471,
-      "forks": 11588,
-      "starsToday": 218,
+      "stars": 65891,
+      "forks": 11623,
+      "starsToday": 719,
       "url": "https://github.com/commaai/openpilot",
-      "rank": "#07",
+      "rank": "#06",
       "why": "It is trending because open-source alternatives give teams more control, portability, and room to customize.",
       "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
       "tags": [
         "Python",
+        "AI",
+        "Open source"
+      ]
+    },
+    {
+      "id": "claude-code-best-practice",
+      "owner": "shanraisshan",
+      "name": "claude-code-best-practice",
+      "title": "shanraisshan / claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 73714,
+      "forks": 7153,
+      "starsToday": 1184,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": "#07",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving HTML repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "HTML",
+        "AI"
+      ]
+    },
+    {
+      "id": "superpowers",
+      "owner": "obra",
+      "name": "superpowers",
+      "title": "obra / superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 340522,
+      "forks": 30308,
+      "starsToday": 712,
+      "url": "https://github.com/obra/superpowers",
+      "rank": "#08",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Shell repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Shell",
+        "AI"
+      ]
+    },
+    {
+      "id": "unitycatalog",
+      "owner": "unitycatalog",
+      "name": "unitycatalog",
+      "title": "unitycatalog / unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "stars": 4086,
+      "forks": 761,
+      "starsToday": 68,
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "rank": "#09",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Java repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Java",
+        "AI",
+        "Open source"
+      ]
+    },
+    {
+      "id": "anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "title": "fastrepl / anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 10656,
+      "forks": 888,
+      "starsToday": 24,
+      "url": "https://github.com/fastrepl/anarlog",
+      "rank": "#10",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Rust repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Rust",
         "AI",
         "Open source"
       ]
@@ -142,11 +202,11 @@ window.trendingRepos = {
       "title": "aquasecurity / trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars": 40879,
-      "forks": 1083,
-      "starsToday": 369,
+      "stars": 41143,
+      "forks": 1092,
+      "starsToday": 323,
       "url": "https://github.com/aquasecurity/trivy",
-      "rank": "#08",
+      "rank": "#11",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving Go repositories and deciding what deserves a deeper look.",
       "tags": [
@@ -155,61 +215,43 @@ window.trendingRepos = {
       ]
     },
     {
-      "id": "passenger",
-      "owner": "Zaneris",
-      "name": "passenger",
-      "title": "Zaneris / passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "language": "C#",
-      "stars": 2200,
-      "forks": 155,
-      "starsToday": 386,
-      "url": "https://github.com/Zaneris/passenger",
-      "rank": "#09",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving C# repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "C#",
-        "AI",
-        "Open source"
-      ]
-    },
-    {
-      "id": "decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "title": "BitterSecurity / Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "id": "vllm-ascend",
+      "owner": "vllm-project",
+      "name": "vllm-ascend",
+      "title": "vllm-project / vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars": 19373,
-      "forks": 3263,
-      "starsToday": 1419,
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "rank": "#10",
+      "stars": 3527,
+      "forks": 3081,
+      "starsToday": 22,
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "rank": "#12",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
       "tags": [
         "Python",
-        "AI"
+        "AI",
+        "Plugin"
       ]
     },
     {
-      "id": "superpowers",
-      "owner": "obra",
-      "name": "superpowers",
-      "title": "obra / superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars": 339919,
-      "forks": 30264,
-      "starsToday": 571,
-      "url": "https://github.com/obra/superpowers",
-      "rank": "#11",
+      "id": "physicsnemo",
+      "owner": "NVIDIA",
+      "name": "physicsnemo",
+      "title": "NVIDIA / physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars": 3868,
+      "forks": 894,
+      "starsToday": 38,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "rank": "#13",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving Shell repositories and deciding what deserves a deeper look.",
+      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
       "tags": [
-        "Shell",
-        "AI"
+        "Python",
+        "AI",
+        "Open source"
       ]
     }
   ]
