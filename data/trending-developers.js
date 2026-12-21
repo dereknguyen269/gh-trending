@@ -1,221 +1,213 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-20T05:00:18.151Z",
+  "updatedAt": "2026-12-21T05:40:48.710Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "ccheever",
+      "id": "mvanhorn",
       "rank": "#01",
-      "name": "Charlie Cheever",
-      "username": "ccheever",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56719?s=96&v=4",
-      "url": "https://github.com/ccheever",
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
+      "url": "https://github.com/mvanhorn",
       "popularRepository": {
-        "name": "llp",
-        "url": "https://github.com/ccheever/llp",
-        "description": "Linked Literate Programming"
+        "name": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
       },
-      "why": "Charlie Cheever is trending because their repository llp is receiving visible attention on GitHub today.",
+      "why": "Matt Van Horn is trending because their repository last30days-skill is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "lalalune",
+      "rank": "#02",
+      "name": "Shaw",
+      "username": "lalalune",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18633264?s=96&v=4",
+      "url": "https://github.com/lalalune",
+      "popularRepository": {
+        "name": "hyperliquid-source",
+        "url": "https://github.com/lalalune/hyperliquid-source",
+        "description": "Independent Hyperliquid reconstruction research: verified binary evidence, pinned source references, and reproducible static analysis."
+      },
+      "why": "Shaw is trending because their repository hyperliquid-source is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "eduwxyz",
-      "rank": "#02",
-      "name": "Eduardo Machado",
-      "username": "eduwxyz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/56757180?s=96&v=4",
-      "url": "https://github.com/eduwxyz",
+      "id": "lollipopkit",
+      "rank": "#03",
+      "name": "lollipopkit🏳️‍⚧️",
+      "username": "lollipopkit",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10864310?s=96&v=4",
+      "url": "https://github.com/lollipopkit",
       "popularRepository": {
-        "name": "tucano",
-        "url": "https://github.com/eduwxyz/tucano",
-        "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on…"
+        "name": "ServerBox",
+        "url": "https://github.com/lollipopkit/ServerBox",
+        "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self…"
       },
-      "why": "Eduardo Machado is trending because their repository tucano is receiving visible attention on GitHub today.",
+      "why": "lollipopkit🏳️‍⚧️ is trending because their repository ServerBox is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI",
-        "Tooling"
+        "Web"
       ]
     },
     {
       "id": "sam-goodwin",
-      "rank": "#03",
+      "rank": "#04",
       "name": "sam",
       "username": "sam-goodwin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/38672686?s=96&v=4",
       "url": "https://github.com/sam-goodwin",
       "popularRepository": {
-        "name": "eventual",
-        "url": "https://github.com/sam-goodwin/eventual",
-        "description": "Build scalable and durable micro-services with APIs, Messaging and Workflows"
+        "name": "zod-class",
+        "url": "https://github.com/sam-goodwin/zod-class",
+        "description": "Create a Class from a ZodObject schema in one line"
       },
-      "why": "sam is trending because their repository eventual is receiving visible attention on GitHub today.",
+      "why": "sam is trending because their repository zod-class is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer",
-        "Events"
+        "Developer"
       ]
     },
     {
-      "id": "deepcoldy",
-      "rank": "#04",
-      "name": "DeepCold",
-      "username": "deepcoldy",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4",
-      "url": "https://github.com/deepcoldy",
-      "popularRepository": {
-        "name": "botmux",
-        "url": "https://github.com/deepcoldy/botmux",
-        "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
-      },
-      "why": "DeepCold is trending because their repository botmux is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "hoangsvit",
+      "id": "elie222",
       "rank": "#05",
-      "name": "David Nguyen",
-      "username": "hoangsvit",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11882322?s=96&v=4",
-      "url": "https://github.com/hoangsvit",
+      "name": "Elie Steinbock",
+      "username": "elie222",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3090527?s=96&v=4",
+      "url": "https://github.com/elie222",
       "popularRepository": {
-        "name": "google-ai",
-        "url": "https://github.com/hoangsvit/google-ai",
-        "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual …"
+        "name": "rakazo",
+        "url": "https://github.com/elie222/rakazo",
+        "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
       },
-      "why": "David Nguyen is trending because their repository google-ai is receiving visible attention on GitHub today.",
+      "why": "Elie Steinbock is trending because their repository rakazo is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer",
-        "AI",
-        "Tooling"
+        "Developer"
       ]
     },
     {
-      "id": "ranxianglei",
+      "id": "mahmud0808",
       "rank": "#06",
-      "name": "ranxianglei",
-      "username": "ranxianglei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12445698?s=96&v=4",
-      "url": "https://github.com/ranxianglei",
+      "name": "DrDisagree",
+      "username": "Mahmud0808",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29881338?s=96&v=4",
+      "url": "https://github.com/Mahmud0808",
       "popularRepository": {
-        "name": "billion-context",
-        "url": "https://github.com/ranxianglei/billion-context",
-        "description": "A context-compression plugin for month-long single sessions (billions of tokens) and small context windows (a 100K context is enough), bi…"
+        "name": "TeleDrive",
+        "url": "https://github.com/Mahmud0808/TeleDrive",
+        "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, …"
       },
-      "why": "ranxianglei is trending because their repository billion-context is receiving visible attention on GitHub today.",
+      "why": "DrDisagree is trending because their repository TeleDrive is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "eugenioenko",
+      "id": "colbymchenry",
       "rank": "#07",
-      "name": "Eugene Yakhnenko",
-      "username": "eugenioenko",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/17834212?s=96&v=4",
-      "url": "https://github.com/eugenioenko",
+      "name": "Colby Mchenry",
+      "username": "colbymchenry",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18431132?s=96&v=4",
+      "url": "https://github.com/colbymchenry",
       "popularRepository": {
-        "name": "ttt",
-        "url": "https://github.com/eugenioenko/ttt",
-        "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. S…"
+        "name": "codegraph",
+        "url": "https://github.com/colbymchenry/codegraph",
+        "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo…"
       },
-      "why": "Eugene Yakhnenko is trending because their repository ttt is receiving visible attention on GitHub today.",
+      "why": "Colby Mchenry is trending because their repository codegraph is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "boulea7",
+      "rank": "#08",
+      "name": "Langning Zhang",
+      "username": "Boulea7",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/145515129?s=96&v=4",
+      "url": "https://github.com/Boulea7",
+      "popularRepository": {
+        "name": "pico-space-pro-kit",
+        "url": "https://github.com/Boulea7/pico-space-pro-kit",
+        "description": "Geek toolkit for PICO Space Pro (B3110): rootless Go SSHD, WireGuard P2P tailcat, Tailscale bootstrap, and spatial capture utilities"
+      },
+      "why": "Langning Zhang is trending because their repository pico-space-pro-kit is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
+        "AI",
         "Tooling"
       ]
     },
     {
-      "id": "t8y2",
-      "rank": "#08",
-      "name": "t8y2",
-      "username": "t8y2",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?s=96&v=4",
-      "url": "https://github.com/t8y2",
-      "popularRepository": {
-        "name": "dbx",
-        "url": "https://github.com/t8y2/dbx",
-        "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, a…"
-      },
-      "why": "t8y2 is trending because their repository dbx is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Data"
-      ]
-    },
-    {
-      "id": "zhukunpenglinyutong",
+      "id": "pbakaus",
       "rank": "#09",
-      "name": "朱昆鹏",
-      "username": "zhukunpenglinyutong",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31264015?s=96&v=4",
-      "url": "https://github.com/zhukunpenglinyutong",
+      "name": "Paul Bakaus",
+      "username": "pbakaus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43004?s=96&v=4",
+      "url": "https://github.com/pbakaus",
       "popularRepository": {
-        "name": "jetbrains-cc-gui",
-        "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
-        "description": "Jetbrains Claude Code and Codex GUI Plugin"
+        "name": "impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
       },
-      "why": "朱昆鹏 is trending because their repository jetbrains-cc-gui is receiving visible attention on GitHub today.",
+      "why": "Paul Bakaus is trending because their repository impeccable is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "mxsm",
+      "id": "iqui27",
       "rank": "#10",
-      "name": "mxsm",
-      "username": "mxsm",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15797831?s=96&v=4",
-      "url": "https://github.com/mxsm",
+      "name": "Henrique Rocha",
+      "username": "iqui27",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44658254?s=96&v=4",
+      "url": "https://github.com/iqui27",
       "popularRepository": {
-        "name": "rocketmq-rust",
-        "url": "https://github.com/mxsm/rocketmq-rust",
-        "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI…"
+        "name": "nuvio-native-legacy",
+        "url": "https://github.com/iqui27/nuvio-native-legacy",
+        "description": "Unofficial native Nuvio client for LG webOS 3+, Samsung Tizen 4+, GoogleTV 7+. C/SDL2/GLES2 on LG and on Samsung (native .tpk, Tizen 4.0-…"
       },
-      "why": "mxsm is trending because their repository rocketmq-rust is receiving visible attention on GitHub today.",
+      "why": "Henrique Rocha is trending because their repository nuvio-native-legacy is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
-        "AI"
+        "Web"
       ]
     },
     {
-      "id": "abue-ammar",
+      "id": "chrox",
       "rank": "#11",
-      "name": "Abue Ammar",
-      "username": "abue-ammar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14371506?s=96&v=4",
-      "url": "https://github.com/abue-ammar",
-      "popularRepository": {
-        "name": "tinycast",
-        "url": "https://github.com/abue-ammar/tinycast",
-        "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source."
-      },
-      "why": "Abue Ammar is trending because their repository tinycast is receiving visible attention on GitHub today.",
+      "name": "Huang Xin",
+      "username": "chrox",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/751535?s=96&v=4",
+      "url": "https://github.com/chrox",
+      "popularRepository": null,
+      "why": "Huang Xin is trending because GitHub users are visiting and following their work today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "deusdata",
+      "id": "avenoxai",
       "rank": "#12",
-      "name": "Martin Vogel",
-      "username": "DeusData",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/81762164?s=96&v=4",
-      "url": "https://github.com/DeusData",
+      "name": "Avenox",
+      "username": "avenoxai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/189995891?s=96&v=4",
+      "url": "https://github.com/avenoxai",
       "popularRepository": {
-        "name": "codebase-memory-mcp",
-        "url": "https://github.com/DeusData/codebase-memory-mcp",
-        "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP too…"
+        "name": "avenoxbeyin",
+        "url": "https://github.com/avenoxai/avenoxbeyin",
+        "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
       },
-      "why": "Martin Vogel is trending because their repository codebase-memory-mcp is receiving visible attention on GitHub today.",
+      "why": "Avenox is trending because their repository avenoxbeyin is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
-        "AI",
-        "Data"
+        "AI"
       ]
     },
     {
@@ -237,21 +229,20 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "emilk",
+      "id": "tarquinen",
       "rank": "#14",
-      "name": "Emil Ernerfeldt",
-      "username": "emilk",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1148717?s=96&v=4",
-      "url": "https://github.com/emilk",
+      "name": "Dan Smolsky",
+      "username": "Tarquinen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78942835?s=96&v=4",
+      "url": "https://github.com/Tarquinen",
       "popularRepository": {
-        "name": "egui",
-        "url": "https://github.com/emilk/egui",
-        "description": "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native"
+        "name": "opencode-dynamic-context-pruning",
+        "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
+        "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage"
       },
-      "why": "Emil Ernerfeldt is trending because their repository egui is receiving visible attention on GitHub today.",
+      "why": "Dan Smolsky is trending because their repository opencode-dynamic-context-pruning is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer",
-        "Web"
+        "Developer"
       ]
     }
   ]
