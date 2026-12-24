@@ -1,64 +1,10 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-23T06:00:12.390Z",
+  "updatedAt": "2026-12-24T06:04:29.716Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "evereq",
-      "rank": "#01",
-      "name": "Ruslan Konviser",
-      "username": "evereq",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/118497?s=96&v=4",
-      "url": "https://github.com/evereq",
-      "popularRepository": {
-        "name": "gauzy",
-        "url": "https://github.com/evereq/gauzy",
-        "description": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co"
-      },
-      "why": "Ruslan Konviser is trending because their repository gauzy is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "lollipopkit",
-      "rank": "#02",
-      "name": "lollipopkit🏳️‍⚧️",
-      "username": "lollipopkit",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10864310?s=96&v=4",
-      "url": "https://github.com/lollipopkit",
-      "popularRepository": {
-        "name": "ServerBox",
-        "url": "https://github.com/lollipopkit/ServerBox",
-        "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self…"
-      },
-      "why": "lollipopkit🏳️‍⚧️ is trending because their repository ServerBox is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI",
-        "Web"
-      ]
-    },
-    {
-      "id": "robertnisipeanu",
-      "rank": "#03",
-      "name": "Robert Nisipeanu",
-      "username": "robertnisipeanu",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/16354517?s=96&v=4",
-      "url": "https://github.com/robertnisipeanu",
-      "popularRepository": {
-        "name": "mgu-store",
-        "url": "https://github.com/robertnisipeanu/mgu-store",
-        "description": "App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks"
-      },
-      "why": "Robert Nisipeanu is trending because their repository mgu-store is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
-      ]
-    },
-    {
       "id": "elie222",
-      "rank": "#04",
+      "rank": "#01",
       "name": "Elie Steinbock",
       "username": "elie222",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3090527?s=96&v=4",
@@ -74,40 +20,62 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "dipankar",
-      "rank": "#05",
-      "name": "Dipankar Sarkar",
-      "username": "dipankar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25072?s=96&v=4",
-      "url": "https://github.com/dipankar",
-      "popularRepository": null,
-      "why": "Dipankar Sarkar is trending because GitHub users are visiting and following their work today.",
+      "id": "douwem",
+      "rank": "#02",
+      "name": "Douwe Maan",
+      "username": "DouweM",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/159434?s=96&v=4",
+      "url": "https://github.com/DouweM",
+      "popularRepository": {
+        "name": "ai-harness-course",
+        "url": "https://github.com/DouweM/ai-harness-course",
+        "description": "Harness engineering with Pydantic AI: an interactive course"
+      },
+      "why": "Douwe Maan is trending because their repository ai-harness-course is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer"
+        "Developer",
+        "AI"
       ]
     },
     {
-      "id": "morluto",
-      "rank": "#06",
-      "name": "morluto",
-      "username": "morluto",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/76467478?s=96&v=4",
-      "url": "https://github.com/morluto",
+      "id": "denissergeevitch",
+      "rank": "#03",
+      "name": "Denis Shiryaev",
+      "username": "DenisSergeevitch",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2140110?s=96&v=4",
+      "url": "https://github.com/DenisSergeevitch",
       "popularRepository": {
-        "name": "rea",
-        "url": "https://github.com/morluto/rea",
-        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+        "name": "ex-ussr-kinship-research",
+        "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+        "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
       },
-      "why": "morluto is trending because their repository rea is receiving visible attention on GitHub today.",
+      "why": "Denis Shiryaev is trending because their repository ex-ussr-kinship-research is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
-        "Tooling",
-        "Web"
+        "AI"
+      ]
+    },
+    {
+      "id": "amir20",
+      "rank": "#04",
+      "name": "Amir Raminfar",
+      "username": "amir20",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/260667?s=96&v=4",
+      "url": "https://github.com/amir20",
+      "popularRepository": {
+        "name": "dozzle",
+        "url": "https://github.com/amir20/dozzle",
+        "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+      },
+      "why": "Amir Raminfar is trending because their repository dozzle is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
       ]
     },
     {
       "id": "kalil0321",
-      "rank": "#07",
+      "rank": "#05",
       "name": "kalil0321",
       "username": "kalil0321",
       "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?s=96&v=4",
@@ -124,39 +92,75 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "mvanhorn",
-      "rank": "#08",
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
-      "url": "https://github.com/mvanhorn",
+      "id": "jamiepine",
+      "rank": "#06",
+      "name": "Jamie Pine",
+      "username": "jamiepine",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32987599?s=96&v=4",
+      "url": "https://github.com/jamiepine",
       "popularRepository": {
-        "name": "last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
+        "name": "voicebox",
+        "url": "https://github.com/jamiepine/voicebox",
+        "description": "The open-source AI voice studio. Clone, dictate, create."
       },
-      "why": "Matt Van Horn is trending because their repository last30days-skill is receiving visible attention on GitHub today.",
+      "why": "Jamie Pine is trending because their repository voicebox is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "shuaixinhuang",
-      "rank": "#09",
-      "name": "ShuaixinHuang",
-      "username": "ShuaixinHuang",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/197200901?s=96&v=4",
-      "url": "https://github.com/ShuaixinHuang",
+      "id": "mantrakp04",
+      "rank": "#07",
+      "name": "Mantra",
+      "username": "mantrakp04",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87142457?s=96&v=4",
+      "url": "https://github.com/mantrakp04",
       "popularRepository": {
-        "name": "sculta-rattle",
-        "url": "https://github.com/ShuaixinHuang/sculta-rattle",
-        "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check m…"
+        "name": "kin",
+        "url": "https://github.com/mantrakp04/kin",
+        "description": "Kin: the Contacts app, rebuilt. Stop being a shitty friend."
       },
-      "why": "ShuaixinHuang is trending because their repository sculta-rattle is receiving visible attention on GitHub today.",
+      "why": "Mantra is trending because their repository kin is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Web"
+      ]
+    },
+    {
+      "id": "jamesward",
+      "rank": "#08",
+      "name": "James Ward",
+      "username": "jamesward",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65043?s=96&v=4",
+      "url": "https://github.com/jamesward",
+      "popularRepository": {
+        "name": "kyo-gpui",
+        "url": "https://github.com/jamesward/kyo-gpui",
+        "description": "No popular repository description available."
+      },
+      "why": "James Ward is trending because their repository kyo-gpui is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
+      ]
+    },
+    {
+      "id": "andreknieriem",
+      "rank": "#09",
+      "name": "Andre Rinas",
+      "username": "andreknieriem",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4500367?s=96&v=4",
+      "url": "https://github.com/andreknieriem",
+      "popularRepository": {
+        "name": "open-headunit",
+        "url": "https://github.com/andreknieriem/open-headunit",
+        "description": "Headunit App for displaying Android Auto and Apple CarPlay"
+      },
+      "why": "Andre Rinas is trending because their repository open-headunit is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Web"
       ]
     },
     {
@@ -166,25 +170,47 @@ window.trendingDevelopers = {
       "username": "benbrandt",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2111074?s=96&v=4",
       "url": "https://github.com/benbrandt",
-      "popularRepository": null,
-      "why": "Ben Brandt is trending because GitHub users are visiting and following their work today.",
+      "popularRepository": {
+        "name": "text-splitter",
+        "url": "https://github.com/benbrandt/text-splitter",
+        "description": "Split text into semantic chunks, up to a desired chunk size. Supports calculating length by characters and tokens, and is callable from R…"
+      },
+      "why": "Ben Brandt is trending because their repository text-splitter is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "boulea7",
+      "id": "davdxpx",
       "rank": "#11",
-      "name": "Langning Zhang",
-      "username": "Boulea7",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/145515129?s=96&v=4",
-      "url": "https://github.com/Boulea7",
+      "name": "𝕏0L0™",
+      "username": "davdxpx",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/217132185?s=96&v=4",
+      "url": "https://github.com/davdxpx",
       "popularRepository": {
-        "name": "pico-space-pro-kit",
-        "url": "https://github.com/Boulea7/pico-space-pro-kit",
-        "description": "Geek toolkit for PICO Space Pro (B3110): rootless Go SSHD, WireGuard P2P tailcat, Tailscale bootstrap, and spatial capture utilities"
+        "name": "peanuts-native",
+        "url": "https://github.com/davdxpx/peanuts-native",
+        "description": "No popular repository description available."
       },
-      "why": "Langning Zhang is trending because their repository pico-space-pro-kit is receiving visible attention on GitHub today.",
+      "why": "𝕏0L0™ is trending because their repository peanuts-native is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "maxjivi05",
+      "rank": "#12",
+      "name": "MaxsTechReview",
+      "username": "maxjivi05",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6025299?s=96&v=4",
+      "url": "https://github.com/maxjivi05",
+      "popularRepository": {
+        "name": "PS5-Tools",
+        "url": "https://github.com/maxjivi05/PS5-Tools",
+        "description": "Save backup, payload manager, file manager and remote access for jailbroken PS5 consoles, with an Android companion app"
+      },
+      "why": "MaxsTechReview is trending because their repository PS5-Tools is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI",
@@ -192,52 +218,33 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "weblate",
-      "rank": "#12",
-      "name": "Weblate (bot)",
-      "username": "weblate",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1607653?s=96&v=4",
-      "url": "https://github.com/weblate",
-      "popularRepository": {
-        "name": "opensudoku",
-        "url": "https://github.com/weblate/opensudoku",
-        "description": "Open Sudoku: Community edition - open-source Sudoku for Android and iOS"
-      },
-      "why": "Weblate (bot) is trending because their repository opensudoku is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
-      ]
-    },
-    {
-      "id": "bdraco",
+      "id": "andrewnakas",
       "rank": "#13",
-      "name": "J. Nick Koston",
-      "username": "bdraco",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/663432?s=96&v=4",
-      "url": "https://github.com/bdraco",
-      "popularRepository": null,
-      "why": "J. Nick Koston is trending because GitHub users are visiting and following their work today.",
+      "name": "Andrew Nakas",
+      "username": "andrewnakas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7544678?s=96&v=4",
+      "url": "https://github.com/andrewnakas",
+      "popularRepository": {
+        "name": "gtav-recomp",
+        "url": "https://github.com/andrewnakas/gtav-recomp",
+        "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue"
+      },
+      "why": "Andrew Nakas is trending because their repository gtav-recomp is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "gtsteffaniak",
+      "id": "1a1a11a",
       "rank": "#14",
-      "name": "Graham Steffaniak",
-      "username": "gtsteffaniak",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42989099?s=96&v=4",
-      "url": "https://github.com/gtsteffaniak",
-      "popularRepository": {
-        "name": "filebrowser",
-        "url": "https://github.com/gtsteffaniak/filebrowser",
-        "description": "📂 Web File Browser"
-      },
-      "why": "Graham Steffaniak is trending because their repository filebrowser is receiving visible attention on GitHub today.",
+      "name": "Juncheng Yang",
+      "username": "1a1a11a",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8584783?s=96&v=4",
+      "url": "https://github.com/1a1a11a",
+      "popularRepository": null,
+      "why": "Juncheng Yang is trending because GitHub users are visiting and following their work today.",
       "tags": [
-        "Developer",
-        "Web"
+        "Developer"
       ]
     }
   ]
