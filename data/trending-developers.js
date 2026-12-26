@@ -1,114 +1,10 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-25T06:00:01.055Z",
+  "updatedAt": "2026-12-26T05:53:22.959Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "davdxpx",
-      "rank": "#01",
-      "name": "𝕏0L0™",
-      "username": "davdxpx",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/217132185?s=96&v=4",
-      "url": "https://github.com/davdxpx",
-      "popularRepository": {
-        "name": "peanuts-native",
-        "url": "https://github.com/davdxpx/peanuts-native",
-        "description": "No popular repository description available."
-      },
-      "why": "𝕏0L0™ is trending because their repository peanuts-native is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "douwem",
-      "rank": "#02",
-      "name": "Douwe Maan",
-      "username": "DouweM",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/159434?s=96&v=4",
-      "url": "https://github.com/DouweM",
-      "popularRepository": {
-        "name": "ai-harness-course",
-        "url": "https://github.com/DouweM/ai-harness-course",
-        "description": "Harness engineering with Pydantic AI: an interactive course"
-      },
-      "why": "Douwe Maan is trending because their repository ai-harness-course is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "amir20",
-      "rank": "#03",
-      "name": "Amir Raminfar",
-      "username": "amir20",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/260667?s=96&v=4",
-      "url": "https://github.com/amir20",
-      "popularRepository": {
-        "name": "dozzle",
-        "url": "https://github.com/amir20/dozzle",
-        "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
-      },
-      "why": "Amir Raminfar is trending because their repository dozzle is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "dipankar",
-      "rank": "#04",
-      "name": "Dipankar Sarkar",
-      "username": "dipankar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/25072?s=96&v=4",
-      "url": "https://github.com/dipankar",
-      "popularRepository": null,
-      "why": "Dipankar Sarkar is trending because GitHub users are visiting and following their work today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "avenoxai",
-      "rank": "#05",
-      "name": "Avenox",
-      "username": "avenoxai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/189995891?s=96&v=4",
-      "url": "https://github.com/avenoxai",
-      "popularRepository": {
-        "name": "avenoxbeyin",
-        "url": "https://github.com/avenoxai/avenoxbeyin",
-        "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
-      },
-      "why": "Avenox is trending because their repository avenoxbeyin is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "pacocartones",
-      "rank": "#06",
-      "name": "Paco Cartones",
-      "username": "pacocartones",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/253313177?s=96&v=4",
-      "url": "https://github.com/pacocartones",
-      "popularRepository": {
-        "name": "free-llm-api-hub",
-        "url": "https://github.com/pacocartones/free-llm-api-hub",
-        "description": "A continuously-verified dataset of free-tier & trial-credit LLM APIs for developers. Every entry dated, sourced to the provider's own doc…"
-      },
-      "why": "Paco Cartones is trending because their repository free-llm-api-hub is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI",
-        "Data"
-      ]
-    },
-    {
       "id": "denissergeevitch",
-      "rank": "#07",
+      "rank": "#01",
       "name": "Denis Shiryaev",
       "username": "DenisSergeevitch",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2140110?s=96&v=4",
@@ -125,25 +21,154 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "shihabal3amri",
-      "rank": "#08",
-      "name": "Shihab",
-      "username": "shihabal3amri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42039842?s=96&v=4",
-      "url": "https://github.com/shihabal3amri",
+      "id": "sokrypton",
+      "rank": "#02",
+      "name": "Sergey Ovchinnikov",
+      "username": "sokrypton",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4187522?s=96&v=4",
+      "url": "https://github.com/sokrypton",
       "popularRepository": {
-        "name": "DiPlay",
-        "url": "https://github.com/shihabal3amri/DiPlay",
-        "description": "Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview."
+        "name": "colabfold-agents",
+        "url": "https://github.com/sokrypton/colabfold-agents",
+        "description": "Open GPU optimization challenge for ColabFold CUDA. People and agents can share ideas, benchmarks and code in issue #1."
       },
-      "why": "Shihab is trending because their repository DiPlay is receiving visible attention on GitHub today.",
+      "why": "Sergey Ovchinnikov is trending because their repository colabfold-agents is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer"
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "morluto",
+      "rank": "#03",
+      "name": "morluto",
+      "username": "morluto",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/76467478?s=96&v=4",
+      "url": "https://github.com/morluto",
+      "popularRepository": {
+        "name": "rea",
+        "url": "https://github.com/morluto/rea",
+        "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+      },
+      "why": "morluto is trending because their repository rea is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Tooling",
+        "Web"
+      ]
+    },
+    {
+      "id": "max-sixty",
+      "rank": "#04",
+      "name": "Maximilian Roos",
+      "username": "max-sixty",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5635139?s=96&v=4",
+      "url": "https://github.com/max-sixty",
+      "popularRepository": {
+        "name": "worktrunk",
+        "url": "https://github.com/max-sixty/worktrunk",
+        "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+      },
+      "why": "Maximilian Roos is trending because their repository worktrunk is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "davdxpx",
+      "rank": "#05",
+      "name": "𝕏0L0™",
+      "username": "davdxpx",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/217132185?s=96&v=4",
+      "url": "https://github.com/davdxpx",
+      "popularRepository": {
+        "name": "peanuts-native",
+        "url": "https://github.com/davdxpx/peanuts-native",
+        "description": "No popular repository description available."
+      },
+      "why": "𝕏0L0™ is trending because their repository peanuts-native is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "mervinpraison",
+      "rank": "#06",
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/454862?s=96&v=4",
+      "url": "https://github.com/MervinPraison",
+      "popularRepository": {
+        "name": "PraisonAI",
+        "url": "https://github.com/MervinPraison/PraisonAI",
+        "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+      },
+      "why": "Mervin Praison is trending because their repository PraisonAI is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI",
+        "Web"
+      ]
+    },
+    {
+      "id": "avenoxai",
+      "rank": "#07",
+      "name": "Avenox",
+      "username": "avenoxai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/189995891?s=96&v=4",
+      "url": "https://github.com/avenoxai",
+      "popularRepository": {
+        "name": "avenoxbeyin",
+        "url": "https://github.com/avenoxai/avenoxbeyin",
+        "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
+      },
+      "why": "Avenox is trending because their repository avenoxbeyin is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "perminder-klair",
+      "rank": "#08",
+      "name": "Parminder Klair",
+      "username": "perminder-klair",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3984412?s=96&v=4",
+      "url": "https://github.com/perminder-klair",
+      "popularRepository": {
+        "name": "subwave",
+        "url": "https://github.com/perminder-klair/subwave",
+        "description": "Personal internet radio: Agentic AI DJ"
+      },
+      "why": "Parminder Klair is trending because their repository subwave is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "ccch1mneyyy",
+      "rank": "#09",
+      "name": "Chimney",
+      "username": "ccch1mneyyy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?s=96&v=4",
+      "url": "https://github.com/ccch1mneyyy",
+      "popularRepository": {
+        "name": "dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
+      },
+      "why": "Chimney is trending because their repository dsh-Go is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
       ]
     },
     {
       "id": "kalil0321",
-      "rank": "#09",
+      "rank": "#10",
       "name": "kalil0321",
       "username": "kalil0321",
       "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?s=96&v=4",
@@ -160,83 +185,74 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "zzet",
-      "rank": "#10",
-      "name": "Andrew Kumanyaev",
-      "username": "zzet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/510788?s=96&v=4",
-      "url": "https://github.com/zzet",
-      "popularRepository": {
-        "name": "gortex",
-        "url": "https://github.com/zzet/gortex",
-        "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktre…"
-      },
-      "why": "Andrew Kumanyaev is trending because their repository gortex is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "jhaizhou-ops",
+      "id": "igawa6",
       "rank": "#11",
-      "name": "jhaizhou-ops",
-      "username": "jhaizhou-ops",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/258432107?s=96&v=4",
-      "url": "https://github.com/jhaizhou-ops",
+      "name": "igawa6",
+      "username": "igawa6",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/99118851?s=96&v=4",
+      "url": "https://github.com/igawa6",
       "popularRepository": {
-        "name": "S2Arm",
-        "url": "https://github.com/jhaizhou-ops/S2Arm",
-        "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on App…"
+        "name": "peanuts-native",
+        "url": "https://github.com/igawa6/peanuts-native",
+        "description": "No popular repository description available."
       },
-      "why": "jhaizhou-ops is trending because their repository S2Arm is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI",
-        "Web"
-      ]
-    },
-    {
-      "id": "timneutkens",
-      "rank": "#12",
-      "name": "Tim Neutkens",
-      "username": "timneutkens",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6324199?s=96&v=4",
-      "url": "https://github.com/timneutkens",
-      "popularRepository": null,
-      "why": "Tim Neutkens is trending because GitHub users are visiting and following their work today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "cliffhall",
-      "rank": "#13",
-      "name": "Cliff Hall",
-      "username": "cliffhall",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/871933?s=96&v=4",
-      "url": "https://github.com/cliffhall",
-      "popularRepository": null,
-      "why": "Cliff Hall is trending because GitHub users are visiting and following their work today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "mvanhorn",
-      "rank": "#14",
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
-      "url": "https://github.com/mvanhorn",
-      "popularRepository": {
-        "name": "last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
-      },
-      "why": "Matt Van Horn is trending because their repository last30days-skill is receiving visible attention on GitHub today.",
+      "why": "igawa6 is trending because their repository peanuts-native is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
+      ]
+    },
+    {
+      "id": "amir20",
+      "rank": "#12",
+      "name": "Amir Raminfar",
+      "username": "amir20",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/260667?s=96&v=4",
+      "url": "https://github.com/amir20",
+      "popularRepository": {
+        "name": "dozzle",
+        "url": "https://github.com/amir20/dozzle",
+        "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
+      },
+      "why": "Amir Raminfar is trending because their repository dozzle is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "gkjohnson",
+      "rank": "#13",
+      "name": "Garrett Johnson",
+      "username": "gkjohnson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/734200?s=96&v=4",
+      "url": "https://github.com/gkjohnson",
+      "popularRepository": {
+        "name": "three-gpu-pathtracer",
+        "url": "https://github.com/gkjohnson/three-gpu-pathtracer",
+        "description": "Path tracing renderer and utilities for three.js built on top of three-mesh-bvh."
+      },
+      "why": "Garrett Johnson is trending because their repository three-gpu-pathtracer is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "onlyterp",
+      "rank": "#14",
+      "name": "TerpBot",
+      "username": "OnlyTerp",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121772140?s=96&v=4",
+      "url": "https://github.com/OnlyTerp",
+      "popularRepository": {
+        "name": "TerpPilot",
+        "url": "https://github.com/OnlyTerp/TerpPilot",
+        "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+      },
+      "why": "TerpBot is trending because their repository TerpPilot is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Web"
       ]
     }
   ]
