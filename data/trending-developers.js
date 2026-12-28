@@ -1,101 +1,10 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-27T05:45:28.392Z",
+  "updatedAt": "2026-12-28T06:33:47.497Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "mervinpraison",
-      "rank": "#01",
-      "name": "Mervin Praison",
-      "username": "MervinPraison",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/454862?s=96&v=4",
-      "url": "https://github.com/MervinPraison",
-      "popularRepository": {
-        "name": "PraisonAI",
-        "url": "https://github.com/MervinPraison/PraisonAI",
-        "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
-      },
-      "why": "Mervin Praison is trending because their repository PraisonAI is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI",
-        "Web"
-      ]
-    },
-    {
-      "id": "denissergeevitch",
-      "rank": "#02",
-      "name": "Denis Shiryaev",
-      "username": "DenisSergeevitch",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2140110?s=96&v=4",
-      "url": "https://github.com/DenisSergeevitch",
-      "popularRepository": {
-        "name": "ex-ussr-kinship-research",
-        "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-        "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
-      },
-      "why": "Denis Shiryaev is trending because their repository ex-ussr-kinship-research is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "kalil0321",
-      "rank": "#03",
-      "name": "kalil0321",
-      "username": "kalil0321",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/92564081?s=96&v=4",
-      "url": "https://github.com/kalil0321",
-      "popularRepository": {
-        "name": "reverse-api-engineer",
-        "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-      },
-      "why": "kalil0321 is trending because their repository reverse-api-engineer is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
-      ]
-    },
-    {
-      "id": "zzet",
-      "rank": "#04",
-      "name": "Andrew Kumanyaev",
-      "username": "zzet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/510788?s=96&v=4",
-      "url": "https://github.com/zzet",
-      "popularRepository": {
-        "name": "gortex",
-        "url": "https://github.com/zzet/gortex",
-        "description": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktre…"
-      },
-      "why": "Andrew Kumanyaev is trending because their repository gortex is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "chenhg5",
-      "rank": "#05",
-      "name": "cg33",
-      "username": "chenhg5",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4344486?s=96&v=4",
-      "url": "https://github.com/chenhg5",
-      "popularRepository": {
-        "name": "linker",
-        "url": "https://github.com/chenhg5/linker",
-        "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP suppo…"
-      },
-      "why": "cg33 is trending because their repository linker is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI",
-        "Web"
-      ]
-    },
-    {
       "id": "777genius",
-      "rank": "#06",
+      "rank": "#01",
       "name": "iliya",
       "username": "777genius",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13103045?s=96&v=4",
@@ -112,43 +21,8 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "amir20",
-      "rank": "#07",
-      "name": "Amir Raminfar",
-      "username": "amir20",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/260667?s=96&v=4",
-      "url": "https://github.com/amir20",
-      "popularRepository": {
-        "name": "dozzle",
-        "url": "https://github.com/amir20/dozzle",
-        "description": "Realtime log viewer for containers. Supports Docker, Swarm and K8s."
-      },
-      "why": "Amir Raminfar is trending because their repository dozzle is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "cyriltovena",
-      "rank": "#08",
-      "name": "Cyril Tovena",
-      "username": "cyriltovena",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1053421?s=96&v=4",
-      "url": "https://github.com/cyriltovena",
-      "popularRepository": {
-        "name": "leech",
-        "url": "https://github.com/cyriltovena/leech",
-        "description": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches."
-      },
-      "why": "Cyril Tovena is trending because their repository leech is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
       "id": "morluto",
-      "rank": "#09",
+      "rank": "#02",
       "name": "morluto",
       "username": "morluto",
       "avatarUrl": "https://avatars.githubusercontent.com/u/76467478?s=96&v=4",
@@ -166,8 +40,95 @@ window.trendingDevelopers = {
       ]
     },
     {
+      "id": "ducha-aiki",
+      "rank": "#03",
+      "name": "Dmytro Mishkin",
+      "username": "ducha-aiki",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4803565?s=96&v=4",
+      "url": "https://github.com/ducha-aiki",
+      "popularRepository": null,
+      "why": "Dmytro Mishkin is trending because GitHub users are visiting and following their work today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "sokrypton",
+      "rank": "#04",
+      "name": "Sergey Ovchinnikov",
+      "username": "sokrypton",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4187522?s=96&v=4",
+      "url": "https://github.com/sokrypton",
+      "popularRepository": {
+        "name": "colabfold-agents",
+        "url": "https://github.com/sokrypton/colabfold-agents",
+        "description": "Open GPU optimization challenge for ColabFold CUDA. People and agents can share ideas, benchmarks and code in issue #1."
+      },
+      "why": "Sergey Ovchinnikov is trending because their repository colabfold-agents is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "denissergeevitch",
+      "rank": "#05",
+      "name": "Denis Shiryaev",
+      "username": "DenisSergeevitch",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2140110?s=96&v=4",
+      "url": "https://github.com/DenisSergeevitch",
+      "popularRepository": {
+        "name": "ex-ussr-kinship-research",
+        "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+        "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records acro…"
+      },
+      "why": "Denis Shiryaev is trending because their repository ex-ussr-kinship-research is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "onlyterp",
+      "rank": "#06",
+      "name": "TerpBot",
+      "username": "OnlyTerp",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/121772140?s=96&v=4",
+      "url": "https://github.com/OnlyTerp",
+      "popularRepository": {
+        "name": "TerpPilot",
+        "url": "https://github.com/OnlyTerp/TerpPilot",
+        "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+      },
+      "why": "TerpBot is trending because their repository TerpPilot is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "Web"
+      ]
+    },
+    {
+      "id": "mervinpraison",
+      "rank": "#07",
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/454862?s=96&v=4",
+      "url": "https://github.com/MervinPraison",
+      "popularRepository": {
+        "name": "PraisonAI",
+        "url": "https://github.com/MervinPraison/PraisonAI",
+        "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
+      },
+      "why": "Mervin Praison is trending because their repository PraisonAI is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI",
+        "Web"
+      ]
+    },
+    {
       "id": "max-sixty",
-      "rank": "#10",
+      "rank": "#08",
       "name": "Maximilian Roos",
       "username": "max-sixty",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5635139?s=96&v=4",
@@ -184,73 +145,100 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "perminder-klair",
+      "id": "shubhamsaboo",
+      "rank": "#09",
+      "name": "Shubham Saboo",
+      "username": "Shubhamsaboo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31396011?s=96&v=4",
+      "url": "https://github.com/Shubhamsaboo",
+      "popularRepository": {
+        "name": "awesome-llm-apps",
+        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+      },
+      "why": "Shubham Saboo is trending because their repository awesome-llm-apps is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI",
+        "Web"
+      ]
+    },
+    {
+      "id": "mateusseiboth",
+      "rank": "#10",
+      "name": "Mateus Seiboth",
+      "username": "mateusseiboth",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14907837?s=96&v=4",
+      "url": "https://github.com/mateusseiboth",
+      "popularRepository": {
+        "name": "android_device_pc_x86_64",
+        "url": "https://github.com/mateusseiboth/android_device_pc_x86_64",
+        "description": "Árvore de dispositivo do LineageOS 24.0 para PCs x86_64 (instalação em pasta, boot pelo GRUB)"
+      },
+      "why": "Mateus Seiboth is trending because their repository android_device_pc_x86_64 is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "cixzhang",
       "rank": "#11",
-      "name": "Parminder Klair",
-      "username": "perminder-klair",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3984412?s=96&v=4",
-      "url": "https://github.com/perminder-klair",
-      "popularRepository": {
-        "name": "subwave",
-        "url": "https://github.com/perminder-klair/subwave",
-        "description": "Personal internet radio: Agentic AI DJ"
-      },
-      "why": "Parminder Klair is trending because their repository subwave is receiving visible attention on GitHub today.",
+      "name": "Cindy Zhang",
+      "username": "cixzhang",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2781099?s=96&v=4",
+      "url": "https://github.com/cixzhang",
+      "popularRepository": null,
+      "why": "Cindy Zhang is trending because GitHub users are visiting and following their work today.",
       "tags": [
-        "Developer",
-        "AI"
+        "Developer"
       ]
     },
     {
-      "id": "vshulcz",
+      "id": "garrytan",
       "rank": "#12",
-      "name": "Vlad Shulcz",
-      "username": "vshulcz",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/99616188?s=96&v=4",
-      "url": "https://github.com/vshulcz",
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19957?s=96&v=4",
+      "url": "https://github.com/garrytan",
       "popularRepository": {
-        "name": "deja-vu",
-        "url": "https://github.com/vshulcz/deja-vu",
-        "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, …"
+        "name": "gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
       },
-      "why": "Vlad Shulcz is trending because their repository deja-vu is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "kixelated",
-      "rank": "#13",
-      "name": "Luke Curley",
-      "username": "kixelated",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/432854?s=96&v=4",
-      "url": "https://github.com/kixelated",
-      "popularRepository": {
-        "name": "mp4-atom",
-        "url": "https://github.com/kixelated/mp4-atom",
-        "description": "A Rust MP4/ISOBMFF encoder and decoder"
-      },
-      "why": "Luke Curley is trending because their repository mp4-atom is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "avenoxai",
-      "rank": "#14",
-      "name": "Avenox",
-      "username": "avenoxai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/189995891?s=96&v=4",
-      "url": "https://github.com/avenoxai",
-      "popularRepository": {
-        "name": "avenoxbeyin",
-        "url": "https://github.com/avenoxai/avenoxbeyin",
-        "description": "Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md"
-      },
-      "why": "Avenox is trending because their repository avenoxbeyin is receiving visible attention on GitHub today.",
+      "why": "Garry Tan is trending because their repository gstack is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
+      ]
+    },
+    {
+      "id": "dhh",
+      "rank": "#13",
+      "name": "David Heinemeier Hansson",
+      "username": "dhh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2741?s=96&v=4",
+      "url": "https://github.com/dhh",
+      "popularRepository": {
+        "name": "omarchy-zonda-zoom-theme",
+        "url": "https://github.com/dhh/omarchy-zonda-zoom-theme",
+        "description": "A cool, carbon-black Pagani Zonda theme for Omarchy"
+      },
+      "why": "David Heinemeier Hansson is trending because their repository omarchy-zonda-zoom-theme is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "igorlukanin",
+      "rank": "#14",
+      "name": "Igor Lukanin",
+      "username": "igorlukanin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3852894?s=96&v=4",
+      "url": "https://github.com/igorlukanin",
+      "popularRepository": null,
+      "why": "Igor Lukanin is trending because GitHub users are visiting and following their work today.",
+      "tags": [
+        "Developer"
       ]
     }
   ]
