@@ -1,5 +1,5 @@
 window.trendingRepos = {
-  "updatedAt": "2026-12-29T07:07:13.834Z",
+  "updatedAt": "2026-12-30T06:27:08.752Z",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
@@ -9,11 +9,30 @@ window.trendingRepos = {
       "title": "0x0funky / agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 11491,
-      "forks": 959,
-      "starsToday": 1492,
+      "stars": 13656,
+      "forks": 1109,
+      "starsToday": 2086,
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "rank": "#01",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Python",
+        "AI"
+      ]
+    },
+    {
+      "id": "decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "title": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 30830,
+      "forks": 5424,
+      "starsToday": 2508,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": "#02",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
       "tags": [
@@ -28,11 +47,11 @@ window.trendingRepos = {
       "title": "Thysrael / Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 23015,
-      "forks": 2993,
-      "starsToday": 1853,
+      "stars": 24101,
+      "forks": 3109,
+      "starsToday": 1197,
       "url": "https://github.com/Thysrael/Horizon",
-      "rank": "#02",
+      "rank": "#03",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
       "tags": [
@@ -47,11 +66,11 @@ window.trendingRepos = {
       "title": "thisnick / agent-wechat",
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
-      "stars": 4291,
-      "forks": 1848,
-      "starsToday": 841,
+      "stars": 5448,
+      "forks": 2218,
+      "starsToday": 1877,
       "url": "https://github.com/thisnick/agent-wechat",
-      "rank": "#03",
+      "rank": "#04",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving Rust repositories and deciding what deserves a deeper look.",
       "tags": [
@@ -61,55 +80,17 @@ window.trendingRepos = {
       ]
     },
     {
-      "id": "decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "title": "BitterSecurity / Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars": 28794,
-      "forks": 5066,
-      "starsToday": 1546,
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "rank": "#04",
-      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Python",
-        "AI"
-      ]
-    },
-    {
-      "id": "warp",
-      "owner": "NVIDIA",
-      "name": "warp",
-      "title": "NVIDIA / warp",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "language": "Python",
-      "stars": 8835,
-      "forks": 875,
-      "starsToday": 680,
-      "url": "https://github.com/NVIDIA/warp",
-      "rank": "#05",
-      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
-      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Python",
-        "Learning"
-      ]
-    },
-    {
-      "id": "lusor",
-      "owner": "lusor-ai",
-      "name": "lusor",
-      "title": "lusor-ai / lusor",
-      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "id": "raea",
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "title": "shinyobjectz / raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars": 2840,
-      "forks": 414,
-      "starsToday": 920,
-      "url": "https://github.com/lusor-ai/lusor",
-      "rank": "#06",
+      "stars": 8235,
+      "forks": 618,
+      "starsToday": 295,
+      "url": "https://github.com/shinyobjectz/raea",
+      "rank": "#05",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving TypeScript repositories and deciding what deserves a deeper look.",
       "tags": [
@@ -118,42 +99,22 @@ window.trendingRepos = {
       ]
     },
     {
-      "id": "or-tools",
-      "owner": "google",
-      "name": "or-tools",
-      "title": "google / or-tools",
-      "description": "Google's Operations Research tools:",
-      "language": "C++",
-      "stars": 16716,
-      "forks": 2802,
-      "starsToday": 605,
-      "url": "https://github.com/google/or-tools",
-      "rank": "#07",
-      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
-      "fit": "Developers evaluating fast-moving C++ repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "C++",
-        "Tooling"
-      ]
-    },
-    {
-      "id": "moltskin-browser",
-      "owner": "yushui2022",
-      "name": "Moltskin-Browser",
-      "title": "yushui2022 / Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "language": "Python",
-      "stars": 1878,
-      "forks": 296,
-      "starsToday": 532,
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "rank": "#08",
+      "id": "ragflow",
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "title": "infiniflow / ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "stars": 96839,
+      "forks": 11875,
+      "starsToday": 280,
+      "url": "https://github.com/infiniflow/ragflow",
+      "rank": "#06",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
-      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
+      "fit": "Developers evaluating fast-moving Go repositories and deciding what deserves a deeper look.",
       "tags": [
-        "Python",
-        "AI",
-        "Open source"
+        "Go",
+        "AI"
       ]
     },
     {
@@ -163,11 +124,11 @@ window.trendingRepos = {
       "title": "Panniantong / Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 129165,
-      "forks": 11633,
-      "starsToday": 2232,
+      "stars": 130665,
+      "forks": 11721,
+      "starsToday": 1676,
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "rank": "#09",
+      "rank": "#07",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
       "tags": [
@@ -176,41 +137,79 @@ window.trendingRepos = {
       ]
     },
     {
-      "id": "mineru",
-      "owner": "opendatalab",
-      "name": "MinerU",
-      "title": "opendatalab / MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "stars": 88651,
-      "forks": 7176,
-      "starsToday": 1071,
-      "url": "https://github.com/opendatalab/MinerU",
+      "id": "skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "title": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 361254,
+      "forks": 30565,
+      "starsToday": 1134,
+      "url": "https://github.com/mattpocock/skills",
+      "rank": "#08",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Shell repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Shell",
+        "AI"
+      ]
+    },
+    {
+      "id": "impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "title": "pbakaus / impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "stars": 133263,
+      "forks": 8163,
+      "starsToday": 561,
+      "url": "https://github.com/pbakaus/impeccable",
+      "rank": "#09",
+      "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
+      "fit": "Developers evaluating fast-moving Rust repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "Rust",
+        "AI"
+      ]
+    },
+    {
+      "id": "everything",
+      "owner": "HeyPuter",
+      "name": "everything",
+      "title": "HeyPuter / everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "stars": 18019,
+      "forks": 1723,
+      "starsToday": 692,
+      "url": "https://github.com/HeyPuter/everything",
       "rank": "#10",
+      "why": "It is trending because open-source alternatives give teams more control, portability, and room to customize.",
+      "fit": "Developers evaluating fast-moving JavaScript repositories and deciding what deserves a deeper look.",
+      "tags": [
+        "JavaScript",
+        "Open source"
+      ]
+    },
+    {
+      "id": "hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "title": "NousResearch / hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 277696,
+      "forks": 63863,
+      "starsToday": 390,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rank": "#11",
       "why": "It is trending because developers are actively testing practical AI workflows, agents, and automation patterns.",
       "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
       "tags": [
         "Python",
-        "AI",
-        "Docs"
-      ]
-    },
-    {
-      "id": "linkedin-skills",
-      "owner": "sergebulaev",
-      "name": "linkedin-skills",
-      "title": "sergebulaev / linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "language": "Python",
-      "stars": 9155,
-      "forks": 1206,
-      "starsToday": 910,
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "rank": "#11",
-      "why": "It is trending because GitHub users are rapidly starring it today, signaling fresh community attention and practical curiosity.",
-      "fit": "Developers evaluating fast-moving Python repositories and deciding what deserves a deeper look.",
-      "tags": [
-        "Python"
+        "AI"
       ]
     }
   ]
