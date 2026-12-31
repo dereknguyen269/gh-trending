@@ -1,5 +1,5 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-30T06:27:08.752Z",
+  "updatedAt": "2026-12-31T06:21:56.600Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
@@ -21,8 +21,42 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "runkids",
+      "id": "koala73",
       "rank": "#02",
+      "name": "Elie Habib",
+      "username": "koala73",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/996596?s=96&v=4",
+      "url": "https://github.com/koala73",
+      "popularRepository": {
+        "name": "worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+      },
+      "why": "Elie Habib is trending because their repository worldmonitor is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "inlitx",
+      "rank": "#03",
+      "name": "InlitX",
+      "username": "InlitX",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/193412982?s=96&v=4",
+      "url": "https://github.com/InlitX",
+      "popularRepository": {
+        "name": "GymMane",
+        "url": "https://github.com/InlitX/GymMane",
+        "description": "Offline gym log for Android. No account, no ads, no internet."
+      },
+      "why": "InlitX is trending because their repository GymMane is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "runkids",
+      "rank": "#04",
       "name": "Willie",
       "username": "runkids",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15520254?s=96&v=4",
@@ -40,8 +74,26 @@ window.trendingDevelopers = {
       ]
     },
     {
+      "id": "garrytan",
+      "rank": "#05",
+      "name": "Garry Tan",
+      "username": "garrytan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19957?s=96&v=4",
+      "url": "https://github.com/garrytan",
+      "popularRepository": {
+        "name": "gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
+      },
+      "why": "Garry Tan is trending because their repository gstack is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
       "id": "phantomptr",
-      "rank": "#03",
+      "rank": "#06",
       "name": "PhantomPtr",
       "username": "phantomptr",
       "avatarUrl": "https://avatars.githubusercontent.com/u/254021847?s=96&v=4",
@@ -59,43 +111,43 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "777genius",
-      "rank": "#04",
-      "name": "iliya",
-      "username": "777genius",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13103045?s=96&v=4",
-      "url": "https://github.com/777genius",
+      "id": "kunchenguid",
+      "rank": "#07",
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3233006?s=96&v=4",
+      "url": "https://github.com/kunchenguid",
       "popularRepository": {
-        "name": "agent-teams-ai",
-        "url": "https://github.com/777genius/agent-teams-ai",
-        "description": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. …"
+        "name": "firstmate",
+        "url": "https://github.com/kunchenguid/firstmate",
+        "description": "Talk to one agent. Ship with a crew."
       },
-      "why": "iliya is trending because their repository agent-teams-ai is receiving visible attention on GitHub today.",
+      "why": "Kun Chen is trending because their repository firstmate is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "inlitx",
-      "rank": "#05",
-      "name": "InlitX",
-      "username": "InlitX",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193412982?s=96&v=4",
-      "url": "https://github.com/InlitX",
+      "id": "majiayu000",
+      "rank": "#08",
+      "name": "lif",
+      "username": "majiayu000",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19658300?s=96&v=4",
+      "url": "https://github.com/majiayu000",
       "popularRepository": {
-        "name": "GymMane",
-        "url": "https://github.com/InlitX/GymMane",
-        "description": "Offline gym log for Android. No account, no ads, no internet."
+        "name": "claude-skill-registry",
+        "url": "https://github.com/majiayu000/claude-skill-registry",
+        "description": "Searchable Claude Code skills catalog with source-linked guides and generated registry artifacts"
       },
-      "why": "InlitX is trending because their repository GymMane is receiving visible attention on GitHub today.",
+      "why": "lif is trending because their repository claude-skill-registry is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
       "id": "thisnick",
-      "rank": "#06",
+      "rank": "#09",
       "name": "Nick Yu",
       "username": "thisnick",
       "avatarUrl": "https://avatars.githubusercontent.com/u/11659178?s=96&v=4",
@@ -103,7 +155,7 @@ window.trendingDevelopers = {
       "popularRepository": {
         "name": "agent-wechat",
         "url": "https://github.com/thisnick/agent-wechat",
-        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+        "description": "Paused. Updates: thisnick.me/updates"
       },
       "why": "Nick Yu is trending because their repository agent-wechat is receiving visible attention on GitHub today.",
       "tags": [
@@ -112,80 +164,62 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "martian56",
-      "rank": "#07",
-      "name": "Martian",
-      "username": "martian56",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/150589141?s=96&v=4",
-      "url": "https://github.com/martian56",
-      "popularRepository": {
-        "name": "redcell",
-        "url": "https://github.com/martian56/redcell",
-        "description": "AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph pla…"
-      },
-      "why": "Martian is trending because their repository redcell is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "garrytan",
-      "rank": "#08",
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19957?s=96&v=4",
-      "url": "https://github.com/garrytan",
-      "popularRepository": {
-        "name": "gstack",
-        "url": "https://github.com/garrytan/gstack",
-        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
-      },
-      "why": "Garry Tan is trending because their repository gstack is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "dsherret",
-      "rank": "#09",
-      "name": "David Sherret",
-      "username": "dsherret",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1609021?s=96&v=4",
-      "url": "https://github.com/dsherret",
-      "popularRepository": {
-        "name": "ts-morph",
-        "url": "https://github.com/dsherret/ts-morph",
-        "description": "TypeScript Compiler API wrapper for static analysis and programmatic code changes."
-      },
-      "why": "David Sherret is trending because their repository ts-morph is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Web"
-      ]
-    },
-    {
-      "id": "lnpandy",
+      "id": "mvanhorn",
       "rank": "#10",
-      "name": "LNP",
-      "username": "LNPANDY",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/90243050?s=96&v=4",
-      "url": "https://github.com/LNPANDY",
+      "name": "Matt Van Horn",
+      "username": "mvanhorn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
+      "url": "https://github.com/mvanhorn",
       "popularRepository": {
-        "name": "NX2Apple",
-        "url": "https://github.com/LNPANDY/NX2Apple",
-        "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game."
+        "name": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
       },
-      "why": "LNP is trending because their repository NX2Apple is receiving visible attention on GitHub today.",
+      "why": "Matt Van Horn is trending because their repository last30days-skill is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
-        "Web"
+        "AI"
+      ]
+    },
+    {
+      "id": "alex09x",
+      "rank": "#11",
+      "name": "Alexander Panasenko",
+      "username": "alex09x",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5381530?s=96&v=4",
+      "url": "https://github.com/alex09x",
+      "popularRepository": {
+        "name": "prod-code",
+        "url": "https://github.com/alex09x/prod-code",
+        "description": "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote…"
+      },
+      "why": "Alexander Panasenko is trending because their repository prod-code is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "baarai",
+      "rank": "#12",
+      "name": "BaaRai",
+      "username": "BaaRai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?s=96&v=4",
+      "url": "https://github.com/BaaRai",
+      "popularRepository": {
+        "name": "ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
+      },
+      "why": "BaaRai is trending because their repository ARTEX is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
       ]
     },
     {
       "id": "zhayujie",
-      "rank": "#11",
+      "rank": "#13",
       "name": "zhayujie",
       "username": "zhayujie",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26161723?s=96&v=4",
@@ -203,57 +237,20 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "shubhamsaboo",
-      "rank": "#12",
-      "name": "Shubham Saboo",
-      "username": "Shubhamsaboo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31396011?s=96&v=4",
-      "url": "https://github.com/Shubhamsaboo",
+      "id": "everettjf",
+      "rank": "#14",
+      "name": "Everett",
+      "username": "everettjf",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1665109?s=96&v=4",
+      "url": "https://github.com/everettjf",
       "popularRepository": {
-        "name": "awesome-llm-apps",
-        "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-        "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+        "name": "PocketNT",
+        "url": "https://github.com/everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode N…"
       },
-      "why": "Shubham Saboo is trending because their repository awesome-llm-apps is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI",
-        "Web"
-      ]
-    },
-    {
-      "id": "physicsdolphin",
-      "rank": "#13",
-      "name": "physicsdolphin",
-      "username": "physicsdolphin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/93106514?s=96&v=4",
-      "url": "https://github.com/physicsdolphin",
-      "popularRepository": {
-        "name": "nv-uefi-unlocker",
-        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -…"
-      },
-      "why": "physicsdolphin is trending because their repository nv-uefi-unlocker is receiving visible attention on GitHub today.",
+      "why": "Everett is trending because their repository PocketNT is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
-      ]
-    },
-    {
-      "id": "boykopovar",
-      "rank": "#14",
-      "name": "boykopovar",
-      "username": "boykopovar",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/184076081?s=96&v=4",
-      "url": "https://github.com/boykopovar",
-      "popularRepository": {
-        "name": "AnyPS5",
-        "url": "https://github.com/boykopovar/AnyPS5",
-        "description": "Tool for automatic PS5 executables porting to Linux and Windows"
-      },
-      "why": "boykopovar is trending because their repository AnyPS5 is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "Tooling"
       ]
     }
   ]
