@@ -1,28 +1,10 @@
 window.trendingDevelopers = {
-  "updatedAt": "2026-12-31T06:21:56.600Z",
+  "updatedAt": "2027-01-01T06:55:08.840Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "sokrypton",
-      "rank": "#01",
-      "name": "Sergey Ovchinnikov",
-      "username": "sokrypton",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4187522?s=96&v=4",
-      "url": "https://github.com/sokrypton",
-      "popularRepository": {
-        "name": "colabfold-agents",
-        "url": "https://github.com/sokrypton/colabfold-agents",
-        "description": "Open GPU optimization challenge for ColabFold CUDA. People and agents can share ideas, benchmarks and code in issue #1."
-      },
-      "why": "Sergey Ovchinnikov is trending because their repository colabfold-agents is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
       "id": "koala73",
-      "rank": "#02",
+      "rank": "#01",
       "name": "Elie Habib",
       "username": "koala73",
       "avatarUrl": "https://avatars.githubusercontent.com/u/996596?s=96&v=4",
@@ -38,25 +20,79 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "inlitx",
-      "rank": "#03",
-      "name": "InlitX",
-      "username": "InlitX",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193412982?s=96&v=4",
-      "url": "https://github.com/InlitX",
+      "id": "mervinpraison",
+      "rank": "#02",
+      "name": "Mervin Praison",
+      "username": "MervinPraison",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/454862?s=96&v=4",
+      "url": "https://github.com/MervinPraison",
       "popularRepository": {
-        "name": "GymMane",
-        "url": "https://github.com/InlitX/GymMane",
-        "description": "Offline gym log for Android. No account, no ads, no internet."
+        "name": "PraisonAI",
+        "url": "https://github.com/MervinPraison/PraisonAI",
+        "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or full…"
       },
-      "why": "InlitX is trending because their repository GymMane is receiving visible attention on GitHub today.",
+      "why": "Mervin Praison is trending because their repository PraisonAI is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI",
+        "Web"
+      ]
+    },
+    {
+      "id": "muncleuscles",
+      "rank": "#03",
+      "name": "Edgars Nemše",
+      "username": "MuncleUscles",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2372232?s=96&v=4",
+      "url": "https://github.com/MuncleUscles",
+      "popularRepository": {
+        "name": "verified-ethereum",
+        "url": "https://github.com/MuncleUscles/verified-ethereum",
+        "description": "Formal conformance proofs for Ethereum’s post-quantum cryptographic infrastructure. An open research track on pnp.fun."
+      },
+      "why": "Edgars Nemše is trending because their repository verified-ethereum is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "runkids",
+      "id": "ruvnet",
       "rank": "#04",
+      "name": "rUv",
+      "username": "ruvnet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?s=96&v=4",
+      "url": "https://github.com/ruvnet",
+      "popularRepository": {
+        "name": "RuView",
+        "url": "https://github.com/ruvnet/RuView",
+        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+      },
+      "why": "rUv is trending because their repository RuView is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "martian56",
+      "rank": "#05",
+      "name": "Martian",
+      "username": "martian56",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/150589141?s=96&v=4",
+      "url": "https://github.com/martian56",
+      "popularRepository": {
+        "name": "redcell",
+        "url": "https://github.com/martian56/redcell",
+        "description": "AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph pla…"
+      },
+      "why": "Martian is trending because their repository redcell is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "runkids",
+      "rank": "#06",
       "name": "Willie",
       "username": "runkids",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15520254?s=96&v=4",
@@ -74,152 +110,8 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "garrytan",
-      "rank": "#05",
-      "name": "Garry Tan",
-      "username": "garrytan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19957?s=96&v=4",
-      "url": "https://github.com/garrytan",
-      "popularRepository": {
-        "name": "gstack",
-        "url": "https://github.com/garrytan/gstack",
-        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and…"
-      },
-      "why": "Garry Tan is trending because their repository gstack is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "phantomptr",
-      "rank": "#06",
-      "name": "PhantomPtr",
-      "username": "phantomptr",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/254021847?s=96&v=4",
-      "url": "https://github.com/phantomptr",
-      "popularRepository": {
-        "name": "ps5upload",
-        "url": "https://github.com/phantomptr/ps5upload",
-        "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser."
-      },
-      "why": "PhantomPtr is trending because their repository ps5upload is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI",
-        "Web"
-      ]
-    },
-    {
-      "id": "kunchenguid",
-      "rank": "#07",
-      "name": "Kun Chen",
-      "username": "kunchenguid",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3233006?s=96&v=4",
-      "url": "https://github.com/kunchenguid",
-      "popularRepository": {
-        "name": "firstmate",
-        "url": "https://github.com/kunchenguid/firstmate",
-        "description": "Talk to one agent. Ship with a crew."
-      },
-      "why": "Kun Chen is trending because their repository firstmate is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "majiayu000",
-      "rank": "#08",
-      "name": "lif",
-      "username": "majiayu000",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/19658300?s=96&v=4",
-      "url": "https://github.com/majiayu000",
-      "popularRepository": {
-        "name": "claude-skill-registry",
-        "url": "https://github.com/majiayu000/claude-skill-registry",
-        "description": "Searchable Claude Code skills catalog with source-linked guides and generated registry artifacts"
-      },
-      "why": "lif is trending because their repository claude-skill-registry is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "thisnick",
-      "rank": "#09",
-      "name": "Nick Yu",
-      "username": "thisnick",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/11659178?s=96&v=4",
-      "url": "https://github.com/thisnick",
-      "popularRepository": {
-        "name": "agent-wechat",
-        "url": "https://github.com/thisnick/agent-wechat",
-        "description": "Paused. Updates: thisnick.me/updates"
-      },
-      "why": "Nick Yu is trending because their repository agent-wechat is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "mvanhorn",
-      "rank": "#10",
-      "name": "Matt Van Horn",
-      "username": "mvanhorn",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/455140?s=96&v=4",
-      "url": "https://github.com/mvanhorn",
-      "popularRepository": {
-        "name": "last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou…"
-      },
-      "why": "Matt Van Horn is trending because their repository last30days-skill is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "alex09x",
-      "rank": "#11",
-      "name": "Alexander Panasenko",
-      "username": "alex09x",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5381530?s=96&v=4",
-      "url": "https://github.com/alex09x",
-      "popularRepository": {
-        "name": "prod-code",
-        "url": "https://github.com/alex09x/prod-code",
-        "description": "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote…"
-      },
-      "why": "Alexander Panasenko is trending because their repository prod-code is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
-      "id": "baarai",
-      "rank": "#12",
-      "name": "BaaRai",
-      "username": "BaaRai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?s=96&v=4",
-      "url": "https://github.com/BaaRai",
-      "popularRepository": {
-        "name": "ARTEX",
-        "url": "https://github.com/BaaRai/ARTEX",
-        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-…"
-      },
-      "why": "BaaRai is trending because their repository ARTEX is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer",
-        "AI"
-      ]
-    },
-    {
       "id": "zhayujie",
-      "rank": "#13",
+      "rank": "#07",
       "name": "zhayujie",
       "username": "zhayujie",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26161723?s=96&v=4",
@@ -237,8 +129,73 @@ window.trendingDevelopers = {
       ]
     },
     {
+      "id": "inlitx",
+      "rank": "#08",
+      "name": "InlitX",
+      "username": "InlitX",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/193412982?s=96&v=4",
+      "url": "https://github.com/InlitX",
+      "popularRepository": {
+        "name": "GymMane",
+        "url": "https://github.com/InlitX/GymMane",
+        "description": "Offline gym log for Android. No account, no ads, no internet."
+      },
+      "why": "InlitX is trending because their repository GymMane is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "c2h5oh",
+      "rank": "#09",
+      "name": "Maciej Lisiewski",
+      "username": "c2h5oh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/446070?s=96&v=4",
+      "url": "https://github.com/c2h5oh",
+      "popularRepository": null,
+      "why": "Maciej Lisiewski is trending because GitHub users are visiting and following their work today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
+      "id": "max-sixty",
+      "rank": "#10",
+      "name": "Maximilian Roos",
+      "username": "max-sixty",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5635139?s=96&v=4",
+      "url": "https://github.com/max-sixty",
+      "popularRepository": {
+        "name": "worktrunk",
+        "url": "https://github.com/max-sixty/worktrunk",
+        "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+      },
+      "why": "Maximilian Roos is trending because their repository worktrunk is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "zerx-lab",
+      "rank": "#11",
+      "name": "zerx-lab",
+      "username": "zerx-lab",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/161401688?s=96&v=4",
+      "url": "https://github.com/zerx-lab",
+      "popularRepository": {
+        "name": "FluxDown",
+        "url": "https://github.com/zerx-lab/FluxDown",
+        "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。"
+      },
+      "why": "zerx-lab is trending because their repository FluxDown is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
+      ]
+    },
+    {
       "id": "everettjf",
-      "rank": "#14",
+      "rank": "#12",
       "name": "Everett",
       "username": "everettjf",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1665109?s=96&v=4",
@@ -251,6 +208,42 @@ window.trendingDevelopers = {
       "why": "Everett is trending because their repository PocketNT is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
+      ]
+    },
+    {
+      "id": "zhukunpenglinyutong",
+      "rank": "#13",
+      "name": "朱昆鹏",
+      "username": "zhukunpenglinyutong",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31264015?s=96&v=4",
+      "url": "https://github.com/zhukunpenglinyutong",
+      "popularRepository": {
+        "name": "jetbrains-cc-gui",
+        "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
+        "description": "Jetbrains Claude Code and Codex GUI Plugin"
+      },
+      "why": "朱昆鹏 is trending because their repository jetbrains-cc-gui is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "realkai42",
+      "rank": "#14",
+      "name": "Kai",
+      "username": "RealKai42",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44634134?s=96&v=4",
+      "url": "https://github.com/RealKai42",
+      "popularRepository": {
+        "name": "qwerty-learner",
+        "url": "https://github.com/RealKai42/qwerty-learner",
+        "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+      },
+      "why": "Kai is trending because their repository qwerty-learner is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
       ]
     }
   ]
