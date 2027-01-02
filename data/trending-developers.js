@@ -1,27 +1,45 @@
 window.trendingDevelopers = {
-  "updatedAt": "2027-01-01T06:55:08.840Z",
+  "updatedAt": "2027-01-02T06:15:40.208Z",
   "source": "https://github.com/trending/developers?since=daily",
   "developers": [
     {
-      "id": "koala73",
+      "id": "ruvnet",
       "rank": "#01",
-      "name": "Elie Habib",
-      "username": "koala73",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/996596?s=96&v=4",
-      "url": "https://github.com/koala73",
+      "name": "rUv",
+      "username": "ruvnet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?s=96&v=4",
+      "url": "https://github.com/ruvnet",
       "popularRepository": {
-        "name": "worldmonitor",
-        "url": "https://github.com/koala73/worldmonitor",
-        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
+        "name": "ruflo",
+        "url": "https://github.com/ruvnet/ruflo",
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI system…"
       },
-      "why": "Elie Habib is trending because their repository worldmonitor is receiving visible attention on GitHub today.",
+      "why": "rUv is trending because their repository ruflo is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "thelegendtubaguy",
+      "rank": "#02",
+      "name": "TheLegendTubaGuy",
+      "username": "thelegendtubaguy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95944177?s=96&v=4",
+      "url": "https://github.com/thelegendtubaguy",
+      "popularRepository": {
+        "name": "Valve-Oil",
+        "url": "https://github.com/thelegendtubaguy/Valve-Oil",
+        "description": "Valve Oil keeps the printers running"
+      },
+      "why": "TheLegendTubaGuy is trending because their repository Valve-Oil is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
       "id": "mervinpraison",
-      "rank": "#02",
+      "rank": "#03",
       "name": "Mervin Praison",
       "username": "MervinPraison",
       "avatarUrl": "https://avatars.githubusercontent.com/u/454862?s=96&v=4",
@@ -39,79 +57,96 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "muncleuscles",
-      "rank": "#03",
-      "name": "Edgars Nemše",
-      "username": "MuncleUscles",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2372232?s=96&v=4",
-      "url": "https://github.com/MuncleUscles",
-      "popularRepository": {
-        "name": "verified-ethereum",
-        "url": "https://github.com/MuncleUscles/verified-ethereum",
-        "description": "Formal conformance proofs for Ethereum’s post-quantum cryptographic infrastructure. An open research track on pnp.fun."
-      },
-      "why": "Edgars Nemše is trending because their repository verified-ethereum is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "ruvnet",
+      "id": "deanchensj",
       "rank": "#04",
-      "name": "rUv",
-      "username": "ruvnet",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2934394?s=96&v=4",
-      "url": "https://github.com/ruvnet",
+      "name": "Shangjie Chen",
+      "username": "DeanChensj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9414763?s=96&v=4",
+      "url": "https://github.com/DeanChensj",
       "popularRepository": {
-        "name": "RuView",
-        "url": "https://github.com/ruvnet/RuView",
-        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a …"
+        "name": "jiangshan-map",
+        "url": "https://github.com/DeanChensj/jiangshan-map",
+        "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-…"
       },
-      "why": "rUv is trending because their repository RuView is receiving visible attention on GitHub today.",
+      "why": "Shangjie Chen is trending because their repository jiangshan-map is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "martian56",
+      "id": "raullenchai",
       "rank": "#05",
-      "name": "Martian",
-      "username": "martian56",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/150589141?s=96&v=4",
-      "url": "https://github.com/martian56",
+      "name": "Raullen Chai",
+      "username": "raullenchai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/989846?s=96&v=4",
+      "url": "https://github.com/raullenchai",
       "popularRepository": {
-        "name": "redcell",
-        "url": "https://github.com/martian56/redcell",
-        "description": "AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph pla…"
+        "name": "esp32-thinks",
+        "url": "https://github.com/raullenchai/esp32-thinks",
+        "description": "A multi-model Muse: personal AI voice assistant on ESP32 - wake word or knob, any OpenAI-compatible brain (STT/chat/TTS mix-and-match), s…"
       },
-      "why": "Martian is trending because their repository redcell is receiving visible attention on GitHub today.",
+      "why": "Raullen Chai is trending because their repository esp32-thinks is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "runkids",
+      "id": "deepcoldy",
       "rank": "#06",
-      "name": "Willie",
-      "username": "runkids",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15520254?s=96&v=4",
-      "url": "https://github.com/runkids",
+      "name": "DeepCold",
+      "username": "deepcoldy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10922642?s=96&v=4",
+      "url": "https://github.com/deepcoldy",
       "popularRepository": {
-        "name": "skillshare",
-        "url": "https://github.com/runkids/skillshare",
-        "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
+        "name": "botmux",
+        "url": "https://github.com/deepcoldy/botmux",
+        "description": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-…"
       },
-      "why": "Willie is trending because their repository skillshare is receiving visible attention on GitHub today.",
+      "why": "DeepCold is trending because their repository botmux is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
-        "AI",
-        "Tooling"
+        "AI"
+      ]
+    },
+    {
+      "id": "alex09x",
+      "rank": "#07",
+      "name": "Alexander Panasenko",
+      "username": "alex09x",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5381530?s=96&v=4",
+      "url": "https://github.com/alex09x",
+      "popularRepository": {
+        "name": "prod-code",
+        "url": "https://github.com/alex09x/prod-code",
+        "description": "Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote…"
+      },
+      "why": "Alexander Panasenko is trending because their repository prod-code is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "everettjf",
+      "rank": "#08",
+      "name": "Everett",
+      "username": "everettjf",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1665109?s=96&v=4",
+      "url": "https://github.com/everettjf",
+      "popularRepository": {
+        "name": "PocketNT",
+        "url": "https://github.com/everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode N…"
+      },
+      "why": "Everett is trending because their repository PocketNT is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer"
       ]
     },
     {
       "id": "zhayujie",
-      "rank": "#07",
+      "rank": "#09",
       "name": "zhayujie",
       "username": "zhayujie",
       "avatarUrl": "https://avatars.githubusercontent.com/u/26161723?s=96&v=4",
@@ -129,118 +164,88 @@ window.trendingDevelopers = {
       ]
     },
     {
-      "id": "inlitx",
-      "rank": "#08",
-      "name": "InlitX",
-      "username": "InlitX",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193412982?s=96&v=4",
-      "url": "https://github.com/InlitX",
-      "popularRepository": {
-        "name": "GymMane",
-        "url": "https://github.com/InlitX/GymMane",
-        "description": "Offline gym log for Android. No account, no ads, no internet."
-      },
-      "why": "InlitX is trending because their repository GymMane is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "c2h5oh",
-      "rank": "#09",
-      "name": "Maciej Lisiewski",
-      "username": "c2h5oh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/446070?s=96&v=4",
-      "url": "https://github.com/c2h5oh",
-      "popularRepository": null,
-      "why": "Maciej Lisiewski is trending because GitHub users are visiting and following their work today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "max-sixty",
+      "id": "koala73",
       "rank": "#10",
-      "name": "Maximilian Roos",
-      "username": "max-sixty",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/5635139?s=96&v=4",
-      "url": "https://github.com/max-sixty",
+      "name": "Elie Habib",
+      "username": "koala73",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/996596?s=96&v=4",
+      "url": "https://github.com/koala73",
       "popularRepository": {
-        "name": "worktrunk",
-        "url": "https://github.com/max-sixty/worktrunk",
-        "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows"
+        "name": "worldmonitor",
+        "url": "https://github.com/koala73/worldmonitor",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market…"
       },
-      "why": "Maximilian Roos is trending because their repository worktrunk is receiving visible attention on GitHub today.",
+      "why": "Elie Habib is trending because their repository worldmonitor is receiving visible attention on GitHub today.",
       "tags": [
-        "Developer",
-        "AI"
+        "Developer"
       ]
     },
     {
-      "id": "zerx-lab",
+      "id": "physicsdolphin",
       "rank": "#11",
-      "name": "zerx-lab",
-      "username": "zerx-lab",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/161401688?s=96&v=4",
-      "url": "https://github.com/zerx-lab",
+      "name": "physicsdolphin",
+      "username": "physicsdolphin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93106514?s=96&v=4",
+      "url": "https://github.com/physicsdolphin",
       "popularRepository": {
-        "name": "FluxDown",
-        "url": "https://github.com/zerx-lab/FluxDown",
-        "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。"
+        "name": "nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubb…"
       },
-      "why": "zerx-lab is trending because their repository FluxDown is receiving visible attention on GitHub today.",
+      "why": "physicsdolphin is trending because their repository nv-uefi-unlocker is receiving visible attention on GitHub today.",
       "tags": [
         "Developer"
       ]
     },
     {
-      "id": "everettjf",
+      "id": "martinfrancois",
       "rank": "#12",
-      "name": "Everett",
-      "username": "everettjf",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1665109?s=96&v=4",
-      "url": "https://github.com/everettjf",
+      "name": "François Martin",
+      "username": "martinfrancois",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14319020?s=96&v=4",
+      "url": "https://github.com/martinfrancois",
       "popularRepository": {
-        "name": "PocketNT",
-        "url": "https://github.com/everettjf/PocketNT",
-        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode N…"
+        "name": "outlook-to-imap",
+        "url": "https://github.com/martinfrancois/outlook-to-imap",
+        "description": "Copies mail from Outlook.com and Hotmail folders into any IMAP server through Microsoft Graph. Not affiliated with Microsoft."
       },
-      "why": "Everett is trending because their repository PocketNT is receiving visible attention on GitHub today.",
-      "tags": [
-        "Developer"
-      ]
-    },
-    {
-      "id": "zhukunpenglinyutong",
-      "rank": "#13",
-      "name": "朱昆鹏",
-      "username": "zhukunpenglinyutong",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/31264015?s=96&v=4",
-      "url": "https://github.com/zhukunpenglinyutong",
-      "popularRepository": {
-        "name": "jetbrains-cc-gui",
-        "url": "https://github.com/zhukunpenglinyutong/jetbrains-cc-gui",
-        "description": "Jetbrains Claude Code and Codex GUI Plugin"
-      },
-      "why": "朱昆鹏 is trending because their repository jetbrains-cc-gui is receiving visible attention on GitHub today.",
+      "why": "François Martin is trending because their repository outlook-to-imap is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
       ]
     },
     {
-      "id": "realkai42",
-      "rank": "#14",
-      "name": "Kai",
-      "username": "RealKai42",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/44634134?s=96&v=4",
-      "url": "https://github.com/RealKai42",
+      "id": "baarai",
+      "rank": "#13",
+      "name": "BaaRai",
+      "username": "BaaRai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130491490?s=96&v=4",
+      "url": "https://github.com/BaaRai",
       "popularRepository": {
-        "name": "qwerty-learner",
-        "url": "https://github.com/RealKai42/qwerty-learner",
-        "description": "为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers"
+        "name": "ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes."
       },
-      "why": "Kai is trending because their repository qwerty-learner is receiving visible attention on GitHub today.",
+      "why": "BaaRai is trending because their repository ARTEX is receiving visible attention on GitHub today.",
+      "tags": [
+        "Developer",
+        "AI"
+      ]
+    },
+    {
+      "id": "kunchenguid",
+      "rank": "#14",
+      "name": "Kun Chen",
+      "username": "kunchenguid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3233006?s=96&v=4",
+      "url": "https://github.com/kunchenguid",
+      "popularRepository": {
+        "name": "firstmate",
+        "url": "https://github.com/kunchenguid/firstmate",
+        "description": "Talk to one agent. Ship with a crew."
+      },
+      "why": "Kun Chen is trending because their repository firstmate is receiving visible attention on GitHub today.",
       "tags": [
         "Developer",
         "AI"
